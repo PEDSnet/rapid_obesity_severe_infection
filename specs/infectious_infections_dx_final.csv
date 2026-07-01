@@ -1,0 +1,1213 @@
+"concept_id","concept_code","vocabulary_id","type","chronicity","bac_type","viral_type","concept_name","common_infectious_diseases"
+45547402,"A36.84","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic tubulo-interstitial nephropathy",NA
+1567301,"A51","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Early syphilis",NA
+35205608,"A59.9","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomoniasis, unspecified",NA
+1567320,"A60","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Anogenital herpesviral [herpes simplex] infections",NA
+35205659,"A80.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute paralytic poliomyelitis, wild virus, imported",NA
+1569447,"J02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute pharyngitis","Acute pharyngitis or tonsillitis"
+1569471,"J21","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute bronchiolitis","Lower respiratory tract infections"
+35208417,"L00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Staphylococcal scalded skin syndrome","Skin and soft tissue infections"
+1569733,"L02.61","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of foot",NA
+45581928,"L03.317","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of buttock",NA
+35208425,"L08.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pyoderma",NA
+1569883,"M00","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pyogenic arthritis",NA
+1567285,"A40","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Streptococcal sepsis",NA
+45576254,"B07.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral wart, unspecified",NA
+35205806,"B35.1","ICD10CM","Fungal infections",NA,NA,NA,"Tinea unguium",NA
+1567237,"A00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cholera","Gastrointestinal infections"
+1567260,"A21","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Tularaemia",NA
+920133,"J09.01","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with respiratory manifestations",NA
+45605881,"J09.010","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with identified avian influenza pneumonia",NA
+45591541,"J09.018","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with other specified type of pneumonia",NA
+45591542,"J09.019","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with unspecified type of pneumonia",NA
+45548101,"J09.02","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with other respiratory manifestations",NA
+45596275,"J09.03","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with gastrointestinal manifestations",NA
+45548102,"J09.090","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with encephalopathy",NA
+45591543,"J09.091","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with myocarditis",NA
+45586658,"J09.092","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with otitis media",NA
+45601117,"J09.098","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified avian influenza virus with other manifestations",NA
+920134,"J09.11","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with respiratory manifestations",NA
+45548103,"J09.110","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with identified novel H1N1 influenza pneumonia",NA
+45576944,"J09.118","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with other specified type of pneumonia",NA
+45605882,"J09.119","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with unspecified type of pneumonia",NA
+45562438,"J09.12","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with other respiratory manifestations",NA
+45562439,"J09.13","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with gastrointestinal manifestations",NA
+45552878,"J09.190","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with encephalopathy",NA
+45591544,"J09.191","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with myocarditis",NA
+45548104,"J09.192","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with otitis media",NA
+45557616,"J09.198","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel H1N1 influenza virus with other manifestations",NA
+35208247,"K35.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis",NA
+35208248,"K35.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with peritoneal abscess",NA
+35208249,"K35.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis, unspecified",NA
+1569753,"L04","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis","Skin and soft tissue infections"
+1571234,"M86.6","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis",NA
+1567262,"A23","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Brucellosis",NA
+1567353,"B01","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Varicella [chickenpox]",NA
+1567410,"B47","ICD10CM",NA,"Chronic infections",NA,NA,"Mycetoma",NA
+45585980,"B99.8","ICD10CM",NA,"Acute infections",NA,NA,"Other infectious disease",NA
+1568270,"G00","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Bacterial meningitis, not elsewhere classified",NA
+35207925,"J04.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute laryngitis",NA
+45581844,"J11.81","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with encephalopathy",NA
+45581845,"J11.89","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with other manifestations",NA
+1569465,"J12","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral pneumonia, not elsewhere classified","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+35207932,"J12.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Adenoviral pneumonia",NA
+35207933,"J12.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Respiratory syncytial virus pneumonia",NA
+35207935,"J12.3","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Human metapneumovirus pneumonia",NA
+35207936,"J12.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral pneumonia",NA
+45567260,"J12.81","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Pneumonia due to SARS-associated coronavirus",NA
+713857,"J12.82","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Pneumonia due to coronavirus disease 2019",NA
+45572161,"J12.89","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral pneumonia",NA
+35207937,"J12.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral pneumonia, unspecified",NA
+35207938,"J13","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pneumonia due to Streptococcus pneumoniae","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+35207939,"J14","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pneumonia due to Hemophilus influenzae","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+1569466,"J15","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Bacterial pneumonia, not elsewhere classified","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+1569521,"K02","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries",NA
+35208123,"K02.3","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Arrested dental caries",NA
+45596293,"K02.61","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on smooth surface limited to enamel",NA
+45543286,"K02.62","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on smooth surface penetrating into dentin",NA
+45572181,"K02.63","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on smooth surface penetrating into pulp",NA
+45572182,"K02.7","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental root caries",NA
+35208124,"K02.9","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries, unspecified",NA
+920136,"K35.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis",NA
+920137,"K35.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with localized peritonitis",NA
+1595605,"K35.30","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with localized peritonitis, without perforation or gangrene",NA
+1595606,"K35.31","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with localized peritonitis and gangrene, without perforation",NA
+1595607,"K35.32","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with perforation, localized peritonitis, and gangrene, without abscess",NA
+1569580,"K35.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other and unspecified acute appendicitis",NA
+45605933,"K35.89","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute appendicitis",NA
+1595609,"K35.890","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute appendicitis without perforation or gangrene",NA
+1569652,"K61","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Abscess of anal and rectal regions",NA
+35208300,"K61.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Anal abscess",NA
+35208301,"K61.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Rectal abscess",NA
+35208302,"K61.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Anorectal abscess",NA
+35208303,"K61.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Ischiorectal abscess",NA
+1595602,"K61.31","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Horseshoe abscess",NA
+1595482,"K61.39","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other ischiorectal abscess",NA
+35208304,"K61.4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Intrasphincteric abscess",NA
+1595611,"K61.5","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Supralevator abscess",NA
+45572245,"L02.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of neck",NA
+45591617,"L02.12","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of neck",NA
+45562522,"L02.13","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of neck",NA
+1569722,"L02.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of trunk",NA
+1569723,"L02.21","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of trunk",NA
+45605968,"L02.211","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of abdominal wall",NA
+45601200,"L02.214","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of groin",NA
+45577013,"L02.221","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of abdominal wall",NA
+45552965,"L02.223","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of chest wall",NA
+45586753,"L02.224","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of groin",NA
+45557686,"L02.225","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of perineum",NA
+45577014,"L02.226","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of umbilicus",NA
+45581919,"L02.229","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of trunk, unspecified",NA
+45586754,"L02.23","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of trunk",NA
+45601201,"L02.231","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of abdominal wall",NA
+45572246,"L02.232","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of back [any part, except buttock]",NA
+45552966,"L02.233","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of chest wall",NA
+45586755,"L02.234","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of groin",NA
+45601202,"L02.235","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of perineum",NA
+45586756,"L02.236","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of umbilicus",NA
+45581920,"L02.239","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of trunk, unspecified",NA
+1569724,"L02.3","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of buttock",NA
+45562524,"L02.32","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of buttock",NA
+45538565,"L02.439","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of limb, unspecified",NA
+1569729,"L02.5","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of hand",NA
+45577017,"L02.611","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of right foot",NA
+45591619,"L02.612","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of left foot",NA
+45586758,"L02.619","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of unspecified foot",NA
+45557689,"L02.62","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of foot",NA
+45596358,"L02.621","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of right foot",NA
+45577018,"L02.622","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of left foot",NA
+45605971,"L02.629","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of unspecified foot",NA
+45543358,"L02.63","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of foot",NA
+45577019,"L02.631","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of right foot",NA
+45533628,"L02.811","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of head [any part, except face]",NA
+45572252,"L02.821","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of head [any part, except face]",NA
+45596362,"L03.315","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of perineum",NA
+45552970,"L03.316","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of umbilicus",NA
+45601207,"L03.319","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of trunk, unspecified",NA
+45591625,"L03.32","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of trunk",NA
+45572257,"L03.321","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of abdominal wall",NA
+45581929,"L03.322","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of back [any part except buttock]",NA
+45577024,"L03.323","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of chest wall",NA
+45601208,"L03.324","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of groin",NA
+45591626,"L03.325","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of perineum",NA
+45581930,"L03.326","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of umbilicus",NA
+45567345,"L03.327","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of buttock",NA
+45586763,"L03.329","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of trunk, unspecified",NA
+1569749,"L03.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of other sites",NA
+1569750,"L03.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of other sites",NA
+45577438,"M86.019","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified shoulder",NA
+1571188,"M86.02","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, humerus",NA
+45538953,"M86.021","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right humerus",NA
+45562938,"M86.022","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left humerus",NA
+45558070,"M86.029","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified humerus",NA
+1571189,"M86.03","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, radius and ulna",NA
+45538954,"M86.031","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right radius and ulna",NA
+45572640,"M86.032","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left radius and ulna",NA
+45567755,"M86.039","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified radius and ulna",NA
+45606416,"M86.042","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left hand",NA
+45572641,"M86.049","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified hand",NA
+45548578,"M86.052","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left femur",NA
+45596773,"M86.059","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified femur",NA
+1571192,"M86.06","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, tibia and fibula",NA
+45596774,"M86.061","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right tibia and fibula",NA
+45538955,"M86.062","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left tibia and fibula",NA
+45577439,"M86.069","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified tibia and fibula",NA
+1571193,"M86.07","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, ankle and foot",NA
+45567756,"M86.072","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left ankle and foot",NA
+45538957,"M86.08","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, other sites",NA
+45534028,"M86.141","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right hand",NA
+45577442,"M86.142","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left hand",NA
+45548580,"M86.149","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified hand",NA
+1571199,"M86.15","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, femur",NA
+45592035,"M86.151","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right femur",NA
+45543778,"M86.162","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left tibia and fibula",NA
+1571201,"M86.17","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, ankle and foot",NA
+45543779,"M86.171","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right ankle and foot",NA
+45558071,"M86.172","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left ankle and foot",NA
+45534029,"M86.179","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified ankle and foot",NA
+45567757,"M86.18","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, other site",NA
+45553360,"M86.19","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, multiple sites",NA
+1571202,"M86.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis",NA
+45596775,"M86.20","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified site",NA
+1571203,"M86.21","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, shoulder",NA
+45534030,"M86.211","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right shoulder",NA
+45582322,"M86.212","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left shoulder",NA
+45572642,"M86.219","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified shoulder",NA
+1571204,"M86.22","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, humerus",NA
+45538961,"M86.221","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right humerus",NA
+45538963,"M86.30","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified site",NA
+1571211,"M86.31","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, shoulder",NA
+45606418,"M86.311","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right shoulder",NA
+45553362,"M86.312","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left shoulder",NA
+45587170,"M86.319","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified shoulder",NA
+1571212,"M86.32","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, humerus",NA
+45596776,"M86.321","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right humerus",NA
+45538964,"M86.322","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left humerus",NA
+45577445,"M86.329","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified humerus",NA
+45592039,"M86.331","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right radius and ulna",NA
+45596777,"M86.332","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left radius and ulna",NA
+45577446,"M86.339","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified radius and ulna",NA
+45567759,"M86.341","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right hand",NA
+45572644,"M86.352","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left femur",NA
+45587172,"M86.359","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified femur",NA
+1571216,"M86.36","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, tibia and fibula",NA
+1571217,"M86.37","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, ankle and foot",NA
+45567760,"M86.371","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right ankle and foot",NA
+45562942,"M86.449","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified hand",NA
+1571223,"M86.45","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, femur",NA
+45601642,"M86.452","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left femur",NA
+45534036,"M86.459","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified femur",NA
+1571224,"M86.46","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, tibia and fibula",NA
+45577448,"M86.461","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right tibia and fibula",NA
+1571225,"M86.47","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, ankle and foot",NA
+45601643,"M86.471","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right ankle and foot",NA
+45538966,"M86.472","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left ankle and foot",NA
+45538967,"M86.479","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified ankle and foot",NA
+45553367,"M86.48","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, other site",NA
+45592041,"M86.49","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, multiple sites",NA
+1571226,"M86.5","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis",NA
+45592042,"M86.50","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified site",NA
+1571227,"M86.51","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, shoulder",NA
+45587174,"M86.511","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right shoulder",NA
+1571228,"M86.52","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, humerus",NA
+45577452,"M86.58","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, other site",NA
+45534038,"M86.59","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, multiple sites",NA
+45567763,"M86.60","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified site",NA
+1571235,"M86.61","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, shoulder",NA
+45601644,"M86.611","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right shoulder",NA
+45562944,"M86.612","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left shoulder",NA
+45562945,"M86.619","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified shoulder",NA
+1571236,"M86.62","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, humerus",NA
+45534039,"M86.621","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right humerus",NA
+45582325,"M86.622","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left humerus",NA
+45567764,"M86.629","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified humerus",NA
+1571237,"M86.63","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, radius and ulna",NA
+45553371,"M86.631","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right radius and ulna",NA
+45596782,"M86.632","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left radius and ulna",NA
+725443,"N61.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Granulomatous mastitis",NA
+725444,"N61.20","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Granulomatous mastitis, unspecified breast",NA
+725445,"N61.21","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Granulomatous mastitis, right breast",NA
+1595656,"O86.04","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Sepsis following an obstetrical procedure",NA
+1595657,"O86.09","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound, other surgical site",NA
+35210366,"O86.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other infection of genital tract following delivery",NA
+45597037,"O86.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cervicitis following delivery",NA
+45534310,"O86.12","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Endometritis following delivery",NA
+45563181,"O86.13","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Vaginitis following delivery",NA
+45606652,"O86.19","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other infection of genital tract following delivery",NA
+1571872,"O86.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Urinary tract infection following delivery",NA
+45577662,"O86.20","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Urinary tract infection following delivery, unspecified",NA
+45606653,"O86.21","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of kidney following delivery",NA
+35209246,"N10","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute pyelonephritis","Urinary tract infections"
+45561689,"A18.85","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of spleen",NA
+45542518,"A18.89","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other sites",NA
+1567258,"A19","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Miliary tuberculosis","Tuberculosis"
+35205529,"A33","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Tetanus neonatorum",NA
+35205530,"A34","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Obstetrical tetanus",NA
+35205531,"A35","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other tetanus",NA
+1567274,"A36","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheria",NA
+35205532,"A36.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pharyngeal diphtheria",NA
+1567245,"A06","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Amoebiasis",NA
+35205450,"A09","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infectious gastroenteritis and colitis, unspecified","Gastrointestinal infections"
+1567249,"A15","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Respiratory tuberculosis","Tuberculosis"
+1567263,"A24","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Glanders and melioidosis",NA
+35205533,"A36.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Nasopharyngeal diphtheria",NA
+35205534,"A36.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Laryngeal diphtheria",NA
+35205535,"A36.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Cutaneous diphtheria",NA
+1567275,"A36.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other diphtheria",NA
+45595583,"A36.81","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic cardiomyopathy",NA
+45571424,"A36.82","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic radiculomyelitis",NA
+45566499,"A36.83","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic polyneuritis",NA
+45590808,"A36.85","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic cystitis",NA
+45605200,"A36.86","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheritic conjunctivitis",NA
+45561697,"A36.89","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other diphtheritic complications",NA
+35205536,"A36.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Diphtheria, unspecified",NA
+1567276,"A37","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough",NA
+45562440,"J09.X2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel influenza A virus with other respiratory manifestations",NA
+45601118,"J09.X3","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel influenza A virus with gastrointestinal manifestations",NA
+1569470,"J20","ICD10CM",NA,"Acute infections",NA,NA,"Acute bronchitis","Lower respiratory tract infections"
+45592044,"M86.552","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left femur",NA
+45553369,"M86.559","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified femur",NA
+1571232,"M86.56","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, tibia and fibula",NA
+45577455,"M86.8X1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, shoulder",NA
+45558075,"M86.8X2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, upper arm",NA
+35225089,"Z21","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Asymptomatic human immunodeficiency virus [HIV] infection status",NA
+786012,"K35.200","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, without perforation or abscess",NA
+786013,"K35.201","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, with perforation, without abscess",NA
+786014,"K35.209","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, without abscess, unspecified as to perforation",NA
+786015,"K35.210","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, without perforation, with abscess",NA
+786016,"K35.211","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, with perforation and abscess",NA
+786017,"K35.219","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, with abscess, unspecified as to perforation",NA
+35205396,"A00.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cholera due to Vibrio cholerae 01, biovar cholerae",NA
+35205397,"A00.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cholera due to Vibrio cholerae 01, biovar eltor",NA
+35205398,"A00.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cholera, unspecified",NA
+1567238,"A01","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid and paratyphoid fevers","Gastrointestinal infections"
+1567239,"A01.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid fever",NA
+45590789,"A01.00","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid fever, unspecified",NA
+45547383,"A01.01","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid meningitis",NA
+45585891,"A01.02","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid fever with heart involvement",NA
+45556887,"A01.03","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid pneumonia",NA
+45542509,"A01.04","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid arthritis",NA
+45537709,"A01.05","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid osteomyelitis",NA
+45571410,"A01.09","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhoid fever with other complications",NA
+35205399,"A01.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Paratyphoid fever A",NA
+35205400,"A01.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Paratyphoid fever B",NA
+35205401,"A01.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Paratyphoid fever C",NA
+35205402,"A01.4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Paratyphoid fever, unspecified",NA
+1567240,"A02","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other salmonella infections","Gastrointestinal infections"
+1567242,"A03","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Shigellosis","Gastrointestinal infections"
+1569504,"J86","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pyothorax",NA
+1567244,"A05","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other bacterial foodborne intoxications, not elsewhere classified","Gastrointestinal infections"
+1567247,"A07","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other protozoal intestinal diseases","Gastrointestinal infections"
+35205439,"A07.0","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Balantidiasis",NA
+35205440,"A07.1","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Giardiasis [lambliasis]",NA
+35205441,"A07.2","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Cryptosporidiosis",NA
+35205442,"A07.3","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Isosporiasis",NA
+45581100,"A07.4","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Cyclosporiasis",NA
+35205443,"A07.8","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other specified protozoal intestinal diseases",NA
+35205444,"A07.9","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Protozoal intestinal disease, unspecified",NA
+35205451,"A15.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of lung",NA
+35205452,"A15.4","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of intrathoracic lymph nodes",NA
+35205453,"A15.5","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of larynx, trachea and bronchus",NA
+35205454,"A15.6","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous pleurisy",NA
+35205455,"A15.7","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Primary respiratory tuberculosis",NA
+35205456,"A15.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other respiratory tuberculosis",NA
+35205457,"A15.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Respiratory tuberculosis unspecified",NA
+1567250,"A17","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of nervous system","Tuberculosis"
+1567252,"A18","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other organs","Tuberculosis"
+1567253,"A18.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of bones and joints",NA
+45595576,"A18.01","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of spine",NA
+45595577,"A18.02","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous arthritis of other joints",NA
+45585901,"A18.03","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other bones",NA
+45585902,"A18.09","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other musculoskeletal tuberculosis",NA
+1567254,"A18.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of genitourinary system",NA
+45537714,"A18.10","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of genitourinary system, unspecified",NA
+45600400,"A18.11","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of kidney and ureter",NA
+45552157,"A18.12","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of bladder",NA
+45552158,"A18.13","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other urinary organs",NA
+45552159,"A18.14","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of prostate",NA
+45605195,"A18.15","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other male genital organs",NA
+45581102,"A18.16","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of cervix",NA
+45571417,"A18.17","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous female pelvic inflammatory disease",NA
+45600401,"A18.18","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other female genital organs",NA
+35205461,"A18.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous peripheral lymphadenopathy",NA
+1567255,"A18.3","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of intestines, peritoneum and mesenteric glands",NA
+45552160,"A18.31","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous peritonitis",NA
+45595578,"A18.32","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous enteritis",NA
+45571418,"A18.39","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Retroperitoneal tuberculosis",NA
+1567256,"A18.5","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of eye",NA
+45595579,"A18.50","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of eye, unspecified",NA
+45561686,"A18.51","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous episcleritis",NA
+45561687,"A18.52","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous keratitis",NA
+45581103,"A18.53","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous chorioretinitis",NA
+45585903,"A18.54","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculous iridocyclitis",NA
+45547396,"A18.59","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other tuberculosis of eye",NA
+35205463,"A18.6","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of (inner) (middle) ear",NA
+1567257,"A18.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other specified organs",NA
+45561688,"A18.81","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of thyroid gland",NA
+45532819,"A18.82","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of other endocrine glands",NA
+45542517,"A18.83","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of digestive tract organs, not elsewhere classified",NA
+35205465,"A19.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Acute miliary tuberculosis of a single specified site",NA
+35205466,"A19.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Acute miliary tuberculosis of multiple sites",NA
+35205467,"A19.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Acute miliary tuberculosis, unspecified",NA
+35205468,"A19.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other miliary tuberculosis",NA
+35205469,"A19.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Miliary tuberculosis, unspecified",NA
+1567259,"A20","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Plague",NA
+1567261,"A22","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Anthrax",NA
+1567265,"A26","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Erysipeloid",NA
+1567266,"A27","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Leptospirosis",NA
+35205507,"A27.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Leptospirosis icterohemorrhagica",NA
+1567267,"A27.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other forms of leptospirosis",NA
+45532826,"A27.81","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Aseptic meningitis in leptospirosis",NA
+45552167,"A27.89","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other forms of leptospirosis",NA
+35205508,"A27.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Leptospirosis, unspecified",NA
+1567268,"A28","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other zoonotic bacterial diseases, not elsewhere classified",NA
+1567269,"A30","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Leprosy [Hansen's disease]",NA
+35205514,"A30.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Indeterminate leprosy",NA
+35205515,"A30.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculoid leprosy",NA
+35205516,"A30.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Borderline tuberculoid leprosy",NA
+35205517,"A30.3","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Borderline leprosy",NA
+35205518,"A30.4","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Borderline lepromatous leprosy",NA
+35205519,"A30.5","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Lepromatous leprosy",NA
+35205520,"A30.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other forms of leprosy",NA
+35205521,"A30.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Leprosy, unspecified",NA
+1567270,"A31","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Infection due to other mycobacteria",NA
+35205522,"A31.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Pulmonary mycobacterial infection",NA
+35205523,"A31.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Cutaneous mycobacterial infection",NA
+45552173,"A31.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Disseminated mycobacterium avium-intracellulare complex (DMAC)",NA
+1567277,"A37.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella pertussis",NA
+45581110,"A37.00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella pertussis without pneumonia",NA
+45600409,"A37.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella pertussis with pneumonia",NA
+1567278,"A37.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella parapertussis",NA
+45600410,"A37.10","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella parapertussis without pneumonia",NA
+45542528,"A37.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to Bordetella parapertussis with pneumonia",NA
+1567279,"A37.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to other Bordetella species",NA
+45556898,"A38.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Scarlet fever with other complications",NA
+45600411,"A38.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Scarlet fever, uncomplicated",NA
+1567282,"A39","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Meningococcal infection",NA
+1567286,"A41","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other sepsis",NA
+1567292,"A44","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Bartonellosis",NA
+35205567,"A46","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Erysipelas","Skin and soft tissue infections"
+1567295,"A49","ICD10CM","Bacterial infections","Acute infections","Bacterial infections without sepsis",NA,"Bacterial infection of unspecified site",NA
+1567296,"A50","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Congenital syphilis",NA
+45585924,"A54.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal cervicitis, unspecified",NA
+45552187,"A54.09","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Other gonococcal infection of lower genitourinary tract",NA
+35205596,"A54.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess",NA
+1567311,"A54.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal pelviperitonitis and other gonococcal genitourinary infection",NA
+45600424,"A54.21","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of kidney and ureter",NA
+45590823,"A54.22","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal prostatitis",NA
+1567313,"A54.4","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of musculoskeletal system",NA
+45600425,"A54.40","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of musculoskeletal system, unspecified",NA
+45566515,"A54.41","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal spondylopathy",NA
+45547418,"A54.42","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal arthritis",NA
+45590824,"A54.43","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal osteomyelitis",NA
+45595591,"A54.49","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of other musculoskeletal tissue",NA
+35205597,"A54.5","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal pharyngitis",NA
+35205598,"A54.6","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of anus and rectum",NA
+1567314,"A54.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Other gonococcal infections",NA
+45537736,"A54.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal meningitis",NA
+45556910,"A54.82","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal brain abscess",NA
+45585925,"A54.83","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal heart infection",NA
+45556911,"A54.84","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal pneumonia",NA
+45605208,"A54.85","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal peritonitis",NA
+45547419,"A54.86","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal sepsis",NA
+45537737,"A54.89","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Other gonococcal infections",NA
+35205599,"A54.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection, unspecified",NA
+35205600,"A55","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chlamydial lymphogranuloma (venereum)",NA
+35205605,"A57","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chancroid",NA
+35205606,"A58","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Granuloma inguinale",NA
+1567318,"A59","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomoniasis",NA
+1567319,"A59.0","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Urogenital trichomoniasis",NA
+45547424,"A59.00","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Urogenital trichomoniasis, unspecified",NA
+35205607,"A59.8","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomoniasis of other sites",NA
+1567321,"A60.0","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of genitalia and urogenital tract",NA
+45585928,"A60.00","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of urogenital system, unspecified",NA
+45566517,"A60.01","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of penis",NA
+45605209,"A60.02","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of other male genital organs",NA
+45600431,"A60.03","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral cervicitis",NA
+35205613,"A64","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Unspecified sexually transmitted disease",NA
+35205614,"A65","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Nonvenereal syphilis",NA
+1567323,"A66","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Yaws",NA
+35205615,"A66.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Initial lesions of yaws",NA
+35205616,"A66.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Multiple papillomata and wet crab yaws",NA
+35205617,"A66.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other early skin lesions of yaws",NA
+35205618,"A66.3","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Hyperkeratosis of yaws",NA
+35205619,"A66.4","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Gummata and ulcers of yaws",NA
+35205620,"A66.5","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Gangosa",NA
+35205621,"A66.6","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Bone and joint lesions of yaws",NA
+35205622,"A66.7","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other manifestations of yaws",NA
+35205623,"A66.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Latent yaws",NA
+35205624,"A66.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Yaws, unspecified",NA
+1567324,"A67","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Pinta [carate]",NA
+35205625,"A67.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Primary lesions of pinta",NA
+35205626,"A67.1","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Intermediate lesions of pinta",NA
+35205627,"A67.2","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Late lesions of pinta",NA
+35205637,"A70","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chlamydia psittaci infections",NA
+1567328,"A71","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Trachoma",NA
+35205638,"A71.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Initial stage of trachoma",NA
+35205639,"A71.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Active stage of trachoma",NA
+35205640,"A71.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Trachoma, unspecified",NA
+1567332,"A77","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Spotted fever [tick-borne rickettsioses]",NA
+1567335,"A80","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute poliomyelitis",NA
+35205658,"A80.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute paralytic poliomyelitis, vaccine-associated",NA
+35205660,"A80.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute paralytic poliomyelitis, wild virus, indigenous",NA
+1567339,"A83","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Mosquito-borne viral encephalitis",NA
+35205671,"A83.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Japanese encephalitis",NA
+35205672,"A83.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Western equine encephalitis",NA
+35205673,"A83.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Eastern equine encephalitis",NA
+1567340,"A84","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Tick-borne viral encephalitis",NA
+35205680,"A84.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Far Eastern tick-borne encephalitis [Russian spring-summer encephalitis]",NA
+35205681,"A84.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Central European tick-borne encephalitis",NA
+725210,"A84.89","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other tick-borne viral encephalitis",NA
+35205683,"A84.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Tick-borne viral encephalitis, unspecified",NA
+1567341,"A85","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral encephalitis, not elsewhere classified",NA
+35205685,"A85.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Adenoviral encephalitis",NA
+35205686,"A85.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Arthropod-borne viral encephalitis, unspecified",NA
+35205687,"A85.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other specified viral encephalitis",NA
+35205688,"A86","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified viral encephalitis",NA
+1567342,"A87","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral meningitis",NA
+35205689,"A87.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Enteroviral meningitis",NA
+35205690,"A87.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Adenoviral meningitis",NA
+35205691,"A87.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Lymphocytic choriomeningitis",NA
+35205692,"A87.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral meningitis",NA
+35205693,"A87.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral meningitis, unspecified",NA
+1567343,"A88","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral infections of central nervous system, not elsewhere classified",NA
+35205694,"A88.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Enteroviral exanthematous fever [Boston exanthem]",NA
+35205695,"A88.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Epidemic vertigo",NA
+35205696,"A88.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other specified viral infections of central nervous system",NA
+35205697,"A89","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified viral infection of central nervous system",NA
+35205698,"A90","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Dengue fever [classical dengue]",NA
+35205699,"A91","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Dengue hemorrhagic fever",NA
+1567344,"A92","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other mosquito-borne viral fevers",NA
+1567346,"A93","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other arthropod-borne viral fevers, not elsewhere classified",NA
+1567348,"A96","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Arenaviral hemorrhagic fever",NA
+35205714,"A96.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Junin hemorrhagic fever",NA
+35205715,"A96.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Machupo hemorrhagic fever",NA
+35205716,"A96.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Lassa fever",NA
+35205717,"A96.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other arenaviral hemorrhagic fevers",NA
+35205718,"A96.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Arenaviral hemorrhagic fever, unspecified",NA
+1567349,"A98","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral haemorrhagic fevers, not elsewhere classified",NA
+35205726,"A99","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified viral hemorrhagic fever",NA
+1567350,"B00","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral [herpes simplex] infections",NA
+1567356,"B02","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Zoster [herpes zoster]",NA
+35205751,"B07","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral warts",NA
+45552210,"B07.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Plantar wart",NA
+45590842,"B07.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral warts",NA
+35205758,"B09","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified viral infection characterized by skin and mucous membrane lesions",NA
+1567372,"B15","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis A",NA
+1567373,"B16","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis B",NA
+1567374,"B17","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other acute viral hepatitis",NA
+35205765,"B17.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute delta-(super) infection of hepatitis B carrier",NA
+1567375,"B17.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis C",NA
+45576259,"B17.10","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis C without hepatic coma",NA
+35205772,"B18.8","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Other chronic viral hepatitis",NA
+35205773,"B18.9","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Chronic viral hepatitis, unspecified",NA
+1567377,"B19","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified viral hepatitis",NA
+1567388,"B30","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral conjunctivitis",NA
+35205787,"B30.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Keratoconjunctivitis due to adenovirus",NA
+35205788,"B30.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Conjunctivitis due to adenovirus",NA
+35205789,"B30.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral pharyngoconjunctivitis",NA
+35205790,"B30.3","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute epidemic hemorrhagic conjunctivitis (enteroviral)",NA
+35205791,"B30.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral conjunctivitis",NA
+35205792,"B30.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral conjunctivitis, unspecified",NA
+1567389,"B33","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other viral diseases, not elsewhere classified",NA
+1567391,"B34","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral infection of unspecified site",NA
+1567392,"B35","ICD10CM","Fungal infections",NA,NA,NA,"Dermatophytosis",NA
+35205805,"B35.0","ICD10CM","Fungal infections",NA,NA,NA,"Tinea barbae and tinea capitis",NA
+35205807,"B35.2","ICD10CM","Fungal infections",NA,NA,NA,"Tinea manuum",NA
+35205808,"B35.3","ICD10CM","Fungal infections",NA,NA,NA,"Tinea pedis",NA
+35205809,"B35.4","ICD10CM","Fungal infections",NA,NA,NA,"Tinea corporis",NA
+35205810,"B35.5","ICD10CM","Fungal infections",NA,NA,NA,"Tinea imbricata",NA
+35205811,"B35.6","ICD10CM","Fungal infections",NA,NA,NA,"Tinea cruris",NA
+35205812,"B35.8","ICD10CM","Fungal infections",NA,NA,NA,"Other dermatophytoses",NA
+35205813,"B35.9","ICD10CM","Fungal infections",NA,NA,NA,"Dermatophytosis, unspecified",NA
+1567393,"B36","ICD10CM","Fungal infections",NA,NA,NA,"Other superficial mycoses",NA
+35205814,"B36.0","ICD10CM","Fungal infections",NA,NA,NA,"Pityriasis versicolor",NA
+35205815,"B36.1","ICD10CM","Fungal infections",NA,NA,NA,"Tinea nigra",NA
+35205816,"B36.2","ICD10CM","Fungal infections",NA,NA,NA,"White piedra",NA
+35205817,"B36.3","ICD10CM","Fungal infections",NA,NA,NA,"Black piedra",NA
+35205818,"B36.8","ICD10CM","Fungal infections",NA,NA,NA,"Other specified superficial mycoses",NA
+35205819,"B36.9","ICD10CM","Fungal infections",NA,NA,NA,"Superficial mycosis, unspecified",NA
+1567394,"B37","ICD10CM","Fungal infections",NA,NA,NA,"Candidiasis",NA
+1567397,"B38","ICD10CM","Fungal infections",NA,NA,NA,"Coccidioidomycosis",NA
+1567399,"B39","ICD10CM","Fungal infections",NA,NA,NA,"Histoplasmosis",NA
+1567400,"B40","ICD10CM","Fungal infections",NA,NA,NA,"Blastomycosis",NA
+1567402,"B41","ICD10CM","Fungal infections",NA,NA,NA,"Paracoccidioidomycosis",NA
+1567403,"B42","ICD10CM","Fungal infections",NA,NA,NA,"Sporotrichosis",NA
+1567405,"B43","ICD10CM","Fungal infections",NA,NA,NA,"Chromomycosis and phaeomycotic abscess",NA
+1567406,"B44","ICD10CM","Fungal infections",NA,NA,NA,"Aspergillosis",NA
+35205861,"B44.0","ICD10CM","Fungal infections",NA,NA,NA,"Invasive pulmonary aspergillosis",NA
+35205862,"B44.1","ICD10CM","Fungal infections",NA,NA,NA,"Other pulmonary aspergillosis",NA
+35205863,"B44.2","ICD10CM","Fungal infections",NA,NA,NA,"Tonsillar aspergillosis",NA
+35205864,"B44.7","ICD10CM","Fungal infections",NA,NA,NA,"Disseminated aspergillosis",NA
+1567407,"B44.8","ICD10CM","Fungal infections",NA,NA,NA,"Other forms of aspergillosis",NA
+45561757,"B44.81","ICD10CM","Fungal infections",NA,NA,NA,"Allergic bronchopulmonary aspergillosis",NA
+45600458,"B44.89","ICD10CM","Fungal infections",NA,NA,NA,"Other forms of aspergillosis",NA
+35205865,"B44.9","ICD10CM","Fungal infections",NA,NA,NA,"Aspergillosis, unspecified",NA
+1567408,"B45","ICD10CM","Fungal infections",NA,NA,NA,"Cryptococcosis",NA
+1567411,"B48","ICD10CM","Fungal infections",NA,NA,NA,"Other mycoses, not elsewhere classified",NA
+35205891,"B50.0","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium falciparum malaria with cerebral complications",NA
+35205892,"B50.8","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other severe and complicated Plasmodium falciparum malaria",NA
+35205893,"B50.9","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium falciparum malaria, unspecified",NA
+35205894,"B51.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Plasmodium vivax malaria with rupture of spleen",NA
+35205895,"B51.8","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Plasmodium vivax malaria with other complications",NA
+35205896,"B51.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Plasmodium vivax malaria without complication",NA
+1567414,"B52","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium malariae malaria",NA
+35205897,"B52.0","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium malariae malaria with nephropathy",NA
+35205898,"B52.8","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium malariae malaria with other complications",NA
+35205903,"B54","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Unspecified malaria",NA
+1567417,"B56","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"African trypanosomiasis",NA
+35205908,"B56.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Gambiense trypanosomiasis",NA
+35205909,"B56.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Rhodesiense trypanosomiasis",NA
+35205910,"B56.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"African trypanosomiasis, unspecified",NA
+1567418,"B57","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease",NA
+35205911,"B57.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Acute Chagas' disease with heart involvement",NA
+35205912,"B57.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Acute Chagas' disease without heart involvement",NA
+35205913,"B57.2","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease (chronic) with heart involvement",NA
+1567419,"B57.3","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease (chronic) with digestive system involvement",NA
+45561759,"B57.30","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease with digestive system involvement, unspecified",NA
+45571474,"B57.40","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease with nervous system involvement, unspecified",NA
+45581175,"B57.41","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Meningitis in Chagas' disease",NA
+45532881,"B57.42","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Meningoencephalitis in Chagas' disease",NA
+45566557,"B57.49","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other nervous system involvement in Chagas' disease",NA
+35205919,"B59","ICD10CM","Fungal infections",NA,NA,NA,"Pneumocystosis",NA
+35205923,"B64","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Unspecified protozoal disease",NA
+1567427,"B66","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other fluke infections",NA
+1567428,"B67","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcosis",NA
+35205938,"B67.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection of liver",NA
+35205939,"B67.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection of lung",NA
+35205940,"B67.2","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection of bone",NA
+1567429,"B67.3","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection, other and multiple sites",NA
+45537771,"B67.31","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection, thyroid gland",NA
+35205942,"B67.5","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus multilocularis infection of liver",NA
+1567430,"B67.6","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus multilocularis infection, other and multiple sites",NA
+45547465,"B67.61","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus multilocularis infection, multiple sites",NA
+45585967,"B67.69","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus multilocularis infection, other sites",NA
+35205943,"B67.7","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus multilocularis infection, unspecified",NA
+35205944,"B67.8","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcosis, unspecified, of liver",NA
+1567431,"B67.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcosis, other and unspecified",NA
+45537772,"B67.90","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcosis, unspecified",NA
+45547466,"B67.99","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other echinococcosis",NA
+1567432,"B68","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Taeniasis",NA
+1567433,"B69","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Cysticercosis",NA
+35205957,"B72","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Dracunculiasis",NA
+1567437,"B73","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis",NA
+45576283,"B73.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis without eye disease",NA
+35205958,"B74.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Filariasis due to Wuchereria bancrofti",NA
+35205959,"B74.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Filariasis due to Brugia malayi",NA
+35205960,"B74.2","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Filariasis due to Brugia timori",NA
+35205961,"B74.3","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Loiasis",NA
+35205962,"B74.4","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Mansonelliasis",NA
+35205963,"B74.8","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other filariases",NA
+35205964,"B74.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Filariasis, unspecified",NA
+35205965,"B75","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Trichinellosis",NA
+1567440,"B76","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Hookworm diseases",NA
+35205966,"B76.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ancylostomiasis",NA
+35205967,"B76.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Necatoriasis",NA
+35205968,"B76.8","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other hookworm diseases",NA
+35205969,"B76.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Hookworm disease, unspecified",NA
+1567441,"B77","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis",NA
+1567442,"B77.8","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis with other complications",NA
+45585972,"B77.89","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis with other complications",NA
+35205971,"B77.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis, unspecified",NA
+1567443,"B78","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Strongyloidiasis",NA
+35205975,"B78.9","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Strongyloidiasis, unspecified",NA
+35205976,"B79","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Trichuriasis",NA
+35205977,"B80","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Enterobiasis",NA
+1567444,"B81","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other intestinal helminthiases, not elsewhere classified",NA
+1567445,"B82","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Unspecified intestinal parasitism",NA
+1567446,"B83","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other helminthiases",NA
+1567447,"B85","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Pediculosis and phthiriasis",NA
+35205993,"B85.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Pediculosis due to Pediculus humanus capitis",NA
+35205994,"B85.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Pediculosis due to Pediculus humanus corporis",NA
+35205995,"B85.2","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Pediculosis, unspecified",NA
+35205996,"B85.3","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Phthiriasis",NA
+35205997,"B85.4","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Mixed pediculosis and phthiriasis",NA
+35205998,"B86","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Scabies",NA
+1567448,"B87","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Myiasis",NA
+35205999,"B87.0","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Cutaneous myiasis",NA
+35206003,"B87.4","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Aural myiasis",NA
+1567449,"B87.8","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Myiasis of other sites",NA
+45542575,"B87.81","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Genitourinary myiasis",NA
+45542576,"B87.82","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Intestinal myiasis",NA
+45532890,"B87.89","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Myiasis of other sites",NA
+35206004,"B87.9","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Myiasis, unspecified",NA
+35206011,"B89","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Unspecified parasitic disease",NA
+1567453,"B95","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Streptococcus, Staphylococcus, and Enterococcus as the cause of diseases classified elsewhere",NA
+35206024,"B95.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Streptococcus, group A, as the cause of diseases classified elsewhere",NA
+35206025,"B95.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Streptococcus, group B, as the cause of diseases classified elsewhere",NA
+35206026,"B95.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Enterococcus as the cause of diseases classified elsewhere",NA
+35206027,"B95.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Streptococcus pneumoniae as the cause of diseases classified elsewhere",NA
+35206029,"B95.5","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Unspecified streptococcus as the cause of diseases classified elsewhere",NA
+35206030,"B95.6","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Staphylococcus aureus as the cause of diseases classified elsewhere",NA
+45571485,"B95.62","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere",NA
+35206031,"B95.7","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other staphylococcus as the cause of diseases classified elsewhere",NA
+35206032,"B95.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Unspecified staphylococcus as the cause of diseases classified elsewhere",NA
+1567456,"B97","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Viral agents as the cause of diseases classified to other chapters",NA
+45561779,"B99.9","ICD10CM",NA,"Acute infections",NA,NA,"Unspecified infectious disease",NA
+1567529,"C46","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Kaposi sarcoma",NA
+35207299,"G01","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Meningitis in bacterial diseases classified elsewhere",NA
+35207301,"G03.0","ICD10CM",NA,"Acute infections",NA,NA,"Nonpyogenic meningitis",NA
+35207302,"G03.1","ICD10CM",NA,"Acute infections",NA,NA,"Chronic meningitis",NA
+35207303,"G03.2","ICD10CM",NA,"Acute infections",NA,NA,"Benign recurrent meningitis [Mollaret]",NA
+35207304,"G03.8","ICD10CM",NA,"Acute infections",NA,NA,"Meningitis due to other specified causes",NA
+35207305,"G03.9","ICD10CM",NA,"Acute infections",NA,NA,"Meningitis, unspecified",NA
+1568278,"G06","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Intracranial and intraspinal abscess and granuloma",NA
+35207308,"G06.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Intracranial abscess and granuloma",NA
+35207309,"G06.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Intraspinal abscess and granuloma",NA
+35207310,"G06.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Extradural and subdural abscess, unspecified",NA
+35207311,"G07","ICD10CM",NA,"Acute infections",NA,NA,"Intracranial and intraspinal abscess and granuloma in diseases classified elsewhere",NA
+1568443,"H00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum and chalazion",NA
+1568444,"H00.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum (externum) (internum) of eyelid",NA
+45600814,"H00.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum",NA
+45591210,"H00.019","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum unspecified eye, unspecified eyelid",NA
+45533177,"H00.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum",NA
+45605577,"H00.021","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum right upper eyelid",NA
+45552554,"H00.022","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum right lower eyelid",NA
+45586329,"H00.023","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum right eye, unspecified eyelid",NA
+45591211,"H00.024","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum left upper eyelid",NA
+45533178,"H00.025","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum left lower eyelid",NA
+45586330,"H00.026","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum left eye, unspecified eyelid",NA
+45576619,"H00.029","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum internum unspecified eye, unspecified eyelid",NA
+45600815,"H00.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of eyelid",NA
+45591212,"H00.031","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of right upper eyelid",NA
+45552555,"H00.032","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of right lower eyelid",NA
+45562117,"H00.033","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of eyelid right eye, unspecified eyelid",NA
+45595970,"H00.034","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of left upper eyelid",NA
+45576620,"H00.036","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of eyelid left eye, unspecified eyelid",NA
+45591213,"H00.039","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of eyelid unspecified eye, unspecified eyelid",NA
+1568445,"H00.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion",NA
+45600816,"H00.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion right upper eyelid",NA
+45547772,"H00.12","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion right lower eyelid",NA
+45542920,"H00.13","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion right eye, unspecified eyelid",NA
+45581526,"H00.14","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion left upper eyelid",NA
+45595971,"H00.15","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion left lower eyelid",NA
+45547773,"H00.16","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion left eye, unspecified eyelid",NA
+45533179,"H00.19","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Chalazion unspecified eye, unspecified eyelid",NA
+1569452,"J04","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute laryngitis and tracheitis",NA
+1569453,"J04.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute tracheitis",NA
+45533539,"J04.10","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute tracheitis without obstruction",NA
+45533540,"J04.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute tracheitis with obstruction",NA
+35207926,"J04.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute laryngotracheitis",NA
+1569454,"J04.3","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Supraglottitis, unspecified",NA
+45562435,"J04.30","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Supraglottitis, unspecified, without obstruction",NA
+45572158,"J04.31","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Supraglottitis, unspecified, with obstruction",NA
+35207930,"J09","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to certain identified influenza viruses","Influenza|Lower respiratory tract infections"
+1569458,"J09.X","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel influenza A virus",NA
+45581841,"J09.X9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel influenza A virus with other manifestations",NA
+1569459,"J10","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus","Influenza|Lower respiratory tract infections"
+45591545,"J10.08","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with other specified pneumonia",NA
+35207931,"J10.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with other respiratory manifestations",NA
+45576945,"J10.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with gastrointestinal manifestations",NA
+1569461,"J10.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with other manifestations",NA
+45586660,"J10.89","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with other manifestations",NA
+1569462,"J11","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus","Influenza|Lower respiratory tract infections"
+1569463,"J11.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with pneumonia",NA
+45586661,"J11.00","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with unspecified type of pneumonia",NA
+45581842,"J11.08","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with specified pneumonia",NA
+1569464,"J11.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with other manifestations",NA
+1569468,"J16","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pneumonia due to other infectious organisms, not elsewhere classified","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+1569469,"J18","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pneumonia, unspecified organism","Pneumonia (excluding pneumonia from influenza)|Lower respiratory tract infections"
+35207952,"J18.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Bronchopneumonia, unspecified organism",NA
+35207953,"J18.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Lobar pneumonia, unspecified organism",NA
+35207954,"J18.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Hypostatic pneumonia, unspecified organism",NA
+35207955,"J18.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other pneumonia, unspecified organism",NA
+35207956,"J18.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pneumonia, unspecified organism",NA
+35207970,"J22","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Unspecified acute lower respiratory infection","Lower respiratory tract infections"
+35207997,"J36","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Peritonsillar abscess",NA
+1595610,"K35.891","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute appendicitis without perforation, with gangrene",NA
+1569717,"L01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Impetigo","Skin and soft tissue infections"
+1569718,"L01.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Impetigo",NA
+45552963,"L01.00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Impetigo, unspecified",NA
+45548180,"L01.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Non-bullous impetigo",NA
+35208418,"L01.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Impetiginization of other dermatoses",NA
+1569719,"L02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle","Skin and soft tissue infections"
+1569720,"L02.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of face",NA
+45577011,"L02.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of face",NA
+45601199,"L02.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of face",NA
+1569721,"L02.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of neck",NA
+45557687,"L02.33","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of buttock",NA
+1569725,"L02.4","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of limb",NA
+1569726,"L02.41","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of limb",NA
+45533626,"L02.411","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of right axilla",NA
+45591618,"L02.412","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of left axilla",NA
+45543356,"L02.413","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of right upper limb",NA
+45538563,"L02.414","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of left upper limb",NA
+1569727,"L02.42","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of limb",NA
+45572247,"L02.421","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of right axilla",NA
+45581921,"L02.422","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of left axilla",NA
+45577015,"L02.423","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of right upper limb",NA
+45548182,"L02.424","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of left upper limb",NA
+45562525,"L02.425","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of right lower limb",NA
+45533627,"L02.426","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of left lower limb",NA
+45562526,"L02.429","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of limb, unspecified",NA
+1569728,"L02.43","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of limb",NA
+45543357,"L02.431","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of right axilla",NA
+45577020,"L02.828","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of other sites",NA
+1569737,"L02.83","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of other sites",NA
+45596359,"L02.831","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of head [any part, except face]",NA
+45567341,"L02.838","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of other sites",NA
+1569738,"L02.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle, unspecified",NA
+45557690,"L02.91","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, unspecified",NA
+45596360,"L03.019","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of unspecified finger",NA
+1569741,"L03.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of finger",NA
+45596361,"L03.031","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of right toe",NA
+45581924,"L03.032","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of left toe",NA
+45572254,"L03.039","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of unspecified toe",NA
+45591623,"L03.041","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of right toe",NA
+45548183,"L03.042","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of left toe",NA
+45548184,"L03.049","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of unspecified toe",NA
+1569742,"L03.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of other parts of limb",NA
+1569743,"L03.11","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of other parts of limb",NA
+45548185,"L03.111","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of right axilla",NA
+45605974,"L03.112","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of left axilla",NA
+45533630,"L03.114","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of left upper limb",NA
+45581925,"L03.115","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of right lower limb",NA
+45567343,"L03.116","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of left lower limb",NA
+45552969,"L03.119","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of unspecified part of limb",NA
+1569744,"L03.12","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of other parts of limb",NA
+45567344,"L03.121","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of right axilla",NA
+45581926,"L03.122","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of left axilla",NA
+45591624,"L03.123","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of right upper limb",NA
+45605975,"L03.124","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of left upper limb",NA
+45572255,"L03.125","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of right lower limb",NA
+45543359,"L03.126","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of left lower limb",NA
+45543360,"L03.129","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of unspecified part of limb",NA
+1569747,"L03.22","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of neck",NA
+45548187,"L03.221","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of neck",NA
+45586761,"L03.222","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of neck",NA
+45572256,"L03.312","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of back [any part except buttock]",NA
+45586762,"L03.313","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of chest wall",NA
+45557693,"L03.314","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of groin",NA
+45557694,"L03.818","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of other sites",NA
+35208422,"L04.3","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis of lower limb",NA
+35208423,"L04.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis of other sites",NA
+35208424,"L04.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis, unspecified",NA
+1569754,"L05","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal cyst and sinus","Skin and soft tissue infections"
+1569755,"L05.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal cyst and sinus with abscess",NA
+45581933,"L05.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal cyst with abscess",NA
+45581934,"L05.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal sinus with abscess",NA
+1569756,"L05.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal cyst and sinus without abscess",NA
+45557695,"L05.91","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal cyst without abscess",NA
+45605977,"L05.92","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pilonidal sinus without abscess",NA
+1569757,"L08","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other local infections of skin and subcutaneous tissue","Skin and soft tissue infections"
+35208426,"L08.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Erythrasma",NA
+45567346,"L08.89","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other specified local infections of the skin and subcutaneous tissue",NA
+35208427,"L08.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Local infection of the skin and subcutaneous tissue, unspecified",NA
+45601646,"M86.8X0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, multiple sites",NA
+45553373,"M86.8X3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, forearm",NA
+1571185,"M86","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Osteomyelitis",NA
+1571186,"M86.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis",NA
+45543776,"M86.00","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified site",NA
+1571187,"M86.01","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, shoulder",NA
+45543777,"M86.012","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, left shoulder",NA
+45538956,"M86.079","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, unspecified ankle and foot",NA
+45538958,"M86.09","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, multiple sites",NA
+1571194,"M86.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis",NA
+45587166,"M86.10","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified site",NA
+1571195,"M86.11","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, shoulder",NA
+45538959,"M86.111","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right shoulder",NA
+45562939,"M86.112","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left shoulder",NA
+45582320,"M86.119","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified shoulder",NA
+1571196,"M86.12","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, humerus",NA
+45601637,"M86.121","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right humerus",NA
+45553359,"M86.122","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left humerus",NA
+45601638,"M86.129","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified humerus",NA
+1571197,"M86.13","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, radius and ulna",NA
+45577441,"M86.139","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified radius and ulna",NA
+1571198,"M86.14","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, hand",NA
+45606417,"M86.222","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left humerus",NA
+45558072,"M86.229","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified humerus",NA
+1571205,"M86.23","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, radius and ulna",NA
+45601640,"M86.231","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right radius and ulna",NA
+45567758,"M86.232","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left radius and ulna",NA
+45553361,"M86.239","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified radius and ulna",NA
+45587168,"M86.241","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right hand",NA
+45543780,"M86.242","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left hand",NA
+1571207,"M86.25","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, femur",NA
+45592037,"M86.251","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right femur",NA
+45577443,"M86.252","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left femur",NA
+45543781,"M86.259","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified femur",NA
+1571208,"M86.26","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, tibia and fibula",NA
+45562940,"M86.269","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified tibia and fibula",NA
+45577444,"M86.272","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left ankle and foot",NA
+45601641,"M86.279","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified ankle and foot",NA
+45592038,"M86.28","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, other site",NA
+45558073,"M86.29","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, multiple sites",NA
+1571210,"M86.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis",NA
+45587173,"M86.372","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left ankle and foot",NA
+45534034,"M86.379","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified ankle and foot",NA
+45592040,"M86.38","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, other site",NA
+1571219,"M86.41","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, shoulder",NA
+45596779,"M86.411","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right shoulder",NA
+45572646,"M86.412","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left shoulder",NA
+45553364,"M86.419","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified shoulder",NA
+1571220,"M86.42","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, humerus",NA
+45543782,"M86.421","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right humerus",NA
+45543784,"M86.429","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified humerus",NA
+1571221,"M86.43","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, radius and ulna",NA
+45562941,"M86.431","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right radius and ulna",NA
+45534035,"M86.432","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left radius and ulna",NA
+45577447,"M86.439","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified radius and ulna",NA
+1571222,"M86.44","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, hand",NA
+45553365,"M86.441","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right hand",NA
+45558074,"M86.442","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left hand",NA
+45582324,"M86.512","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left shoulder",NA
+45534037,"M86.519","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified shoulder",NA
+45538968,"M86.521","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right humerus",NA
+45538969,"M86.522","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left humerus",NA
+1571229,"M86.53","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, radius and ulna",NA
+45587175,"M86.531","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right radius and ulna",NA
+45577449,"M86.532","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left radius and ulna",NA
+45606421,"M86.539","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified radius and ulna",NA
+45606422,"M86.541","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right hand",NA
+45553368,"M86.549","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified hand",NA
+1571231,"M86.55","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, femur",NA
+45577450,"M86.551","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right femur",NA
+45543785,"M86.561","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right tibia and fibula",NA
+45553370,"M86.562","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left tibia and fibula",NA
+45538970,"M86.569","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified tibia and fibula",NA
+45577451,"M86.571","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, right ankle and foot",NA
+45572647,"M86.572","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left ankle and foot",NA
+45596780,"M86.579","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified ankle and foot",NA
+45582326,"M86.639","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified radius and ulna",NA
+45582327,"M86.641","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right hand",NA
+45577453,"M86.642","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left hand",NA
+45577454,"M86.649","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified hand",NA
+1571239,"M86.65","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, thigh",NA
+45596783,"M86.651","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right thigh",NA
+45592045,"M86.652","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left thigh",NA
+45601645,"M86.659","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified thigh",NA
+1571240,"M86.66","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, tibia and fibula",NA
+45606423,"M86.661","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right tibia and fibula",NA
+45534040,"M86.662","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left tibia and fibula",NA
+45582328,"M86.669","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified tibia and fibula",NA
+45592046,"M86.671","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, right ankle and foot",NA
+45543786,"M86.672","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, left ankle and foot",NA
+45582329,"M86.679","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, unspecified ankle and foot",NA
+45587177,"M86.68","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, other site",NA
+45582330,"M86.69","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, multiple sites",NA
+1571242,"M86.8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis",NA
+1571243,"M86.8X","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis",NA
+45534041,"M86.8X4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, hand",NA
+45572648,"M86.8X5","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, thigh",NA
+45572649,"M86.8X6","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, lower leg",NA
+45553374,"M86.8X7","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, ankle and foot",NA
+45553375,"M86.8X8","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, other site",NA
+45567765,"M86.8X9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other osteomyelitis, unspecified sites",NA
+35209110,"M86.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Osteomyelitis, unspecified",NA
+35209378,"N74","ICD10CM",NA,"Acute infections",NA,NA,"Female pelvic inflammatory disorders in diseases classified elsewhere",NA
+1571903,"O98","ICD10CM",NA,"Acute infections",NA,NA,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",NA
+1571991,"P23","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Congenital pneumonia",NA
+1572008,"P36","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Bacterial sepsis of newborn",NA
+1572011,"P37","ICD10CM",NA,"Acute infections",NA,NA,"Other congenital infectious and parasitic diseases",NA
+45562943,"M86.462","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left tibia and fibula",NA
+45553366,"M86.469","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified tibia and fibula",NA
+1567289,"A42","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Actinomycosis",NA
+45605221,"B17.11","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis C with hepatic coma",NA
+35205766,"B17.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute hepatitis E",NA
+35205767,"B17.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other specified acute viral hepatitis",NA
+35205768,"B17.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute viral hepatitis, unspecified",NA
+1567376,"B18","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Chronic viral hepatitis",NA
+45538153,"H00.015","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum left lower eyelid",NA
+45605970,"L02.529","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle unspecified hand",NA
+1571527,"N45","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Orchitis and epididymitis",NA
+45586752,"L02.222","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of back [any part, except buttock and flank]",NA
+45605969,"L02.212","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of back [any part, except buttock and flank]",NA
+35210364,"O85","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Puerperal sepsis",NA
+1571871,"O86","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other puerperal infections",NA
+35210365,"O86.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound",NA
+1595652,"O86.00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound, unspecified",NA
+1595653,"O86.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound, superficial incisional site",NA
+1595654,"O86.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound, deep incisional site",NA
+1595655,"O86.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of obstetric surgical wound, organ and space site",NA
+1348468,"L02.217","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of flank",NA
+1348469,"L02.227","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of flank",NA
+1348470,"L03.31A","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of flank",NA
+1348471,"L03.32A","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of flank",NA
+35205464,"A18.7","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of adrenal glands",NA
+45581104,"A18.84","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of heart",NA
+1567264,"A25","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Rat-bite fevers",NA
+45547417,"A54.23","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of other male genital organs",NA
+45532845,"A54.24","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal female pelvic inflammatory disease",NA
+45595589,"A54.29","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Other gonococcal genitourinary infections",NA
+1567312,"A54.3","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of eye",NA
+45566513,"A54.30","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of eye, unspecified",NA
+45537735,"A54.31","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal conjunctivitis",NA
+45605210,"A60.04","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral vulvovaginitis",NA
+45561723,"A60.09","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of other urogenital tract",NA
+35205609,"A60.1","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Herpesviral infection of perianal skin and rectum",NA
+35205610,"A60.9","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Anogenital herpesviral infection, unspecified",NA
+35205628,"A67.3","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Mixed lesions of pinta",NA
+35205629,"A67.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Pinta, unspecified",NA
+1567325,"A68","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Relapsing fevers",NA
+35205630,"A68.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Louse-borne relapsing fever",NA
+35205631,"A68.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Tick-borne relapsing fever",NA
+35205632,"A68.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Relapsing fever, unspecified",NA
+1567331,"A75","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Typhus fever",NA
+1567336,"A80.3","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute paralytic poliomyelitis, other and unspecified",NA
+45600436,"A80.30","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute paralytic poliomyelitis, unspecified",NA
+45561726,"A80.39","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other acute paralytic poliomyelitis",NA
+35205661,"A80.4","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute nonparalytic poliomyelitis",NA
+35205662,"A80.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute poliomyelitis, unspecified",NA
+35205682,"A84.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other tick-borne viral encephalitis",NA
+725209,"A84.81","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Powassan virus disease",NA
+35205684,"A85.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Enteroviral encephalitis",NA
+35205710,"A94","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Unspecified arthropod-borne viral fever",NA
+1567347,"A95","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Yellow fever",NA
+35205711,"A95.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Sylvatic yellow fever",NA
+35205712,"A95.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Urban yellow fever",NA
+35205713,"A95.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Yellow fever, unspecified",NA
+35205769,"B18.0","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Chronic viral hepatitis B with delta-agent",NA
+35205770,"B18.1","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Chronic viral hepatitis B without delta-agent",NA
+35205771,"B18.2","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Chronic viral hepatitis C",NA
+35205776,"B20","ICD10CM","Viral infections","Chronic infections",NA,"Persistent infections (other than herpesvirus)","Human immunodeficiency virus [HIV] disease","HIV"
+1567380,"B25","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Cytomegaloviral disease",NA
+35205777,"B25.0","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Cytomegaloviral pneumonitis",NA
+35205778,"B25.1","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Cytomegaloviral hepatitis",NA
+35205779,"B25.2","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Cytomegaloviral pancreatitis",NA
+35205780,"B25.8","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Other cytomegaloviral diseases",NA
+35205781,"B25.9","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Cytomegaloviral disease, unspecified",NA
+1567381,"B26","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Mumps",NA
+1567409,"B46","ICD10CM","Fungal infections",NA,NA,NA,"Zygomycosis",NA
+35205899,"B52.9","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium malariae malaria without complication",NA
+1567415,"B53","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other parasitologically confirmed malaria",NA
+45605241,"B57.31","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Megaesophagus in Chagas' disease",NA
+45581174,"B57.32","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Megacolon in Chagas' disease",NA
+45600463,"B57.39","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other digestive system involvement in Chagas' disease",NA
+1567420,"B57.4","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease (chronic) with nervous system involvement",NA
+45552231,"B67.32","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection, multiple sites",NA
+45576279,"B67.39","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection, other sites",NA
+35205941,"B67.4","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Echinococcus granulosus infection, unspecified",NA
+1567438,"B73.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis with eye disease",NA
+45532884,"B73.00","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis with eye involvement, unspecified",NA
+45561765,"B73.01","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis with endophthalmitis",NA
+45542573,"B73.02","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis with glaucoma",NA
+45552233,"B73.09","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Onchocerciasis with other eye involvement",NA
+1567439,"B74","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Filariasis",NA
+35205970,"B77.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis with intestinal complications",NA
+45552235,"B77.81","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Ascariasis pneumonia",NA
+35206000,"B87.1","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Wound myiasis",NA
+35206001,"B87.2","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Ocular myiasis",NA
+35206002,"B87.3","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Nasopharyngeal myiasis",NA
+45537779,"B95.61","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere",NA
+1567460,"B99","ICD10CM",NA,"Acute infections",NA,NA,"Other and unspecified infectious diseases",NA
+45581525,"H00.011","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum right upper eyelid",NA
+45586328,"H00.012","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum right lower eyelid",NA
+45571843,"H00.013","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum right eye, unspecified eyelid",NA
+45538152,"H00.014","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum left upper eyelid",NA
+45547771,"H00.016","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Hordeolum externum left eye, unspecified eyelid",NA
+1569448,"J03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute tonsillitis","Acute pharyngitis or tonsillitis"
+1569460,"J10.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with pneumonia",NA
+45567259,"J10.00","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with unspecified type of pneumonia",NA
+45543254,"J10.01","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with the same other identified influenza virus pneumonia",NA
+45586659,"J10.81","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with encephalopathy",NA
+45591546,"J10.82","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with myocarditis",NA
+45601121,"J10.83","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to other identified influenza virus with otitis media",NA
+8689,"J11.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with other respiratory manifestations",NA
+45572160,"J11.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with gastrointestinal manifestations",NA
+35207934,"J12.2","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Parainfluenza virus pneumonia",NA
+35207967,"J21.0","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute bronchiolitis due to respiratory syncytial virus",NA
+920135,"J21.1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute bronchiolitis due to human metapneumovirus",NA
+35207968,"J21.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute bronchiolitis due to other specified organisms",NA
+35207969,"J21.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Acute bronchiolitis, unspecified",NA
+1595603,"K35.20","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, without abscess",NA
+1595604,"K35.21","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with generalized peritonitis, with abscess",NA
+1595608,"K35.33","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis with perforation, localized peritonitis, and gangrene, with abscess",NA
+45538522,"K35.80","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Unspecified acute appendicitis",NA
+1569735,"L02.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of other sites",NA
+45586750,"L01.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Bockhart's impetigo",NA
+45596353,"L01.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Bullous impetigo",NA
+45572244,"L01.09","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other impetigo",NA
+45543355,"L02.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of face",NA
+45552964,"L02.213","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of chest wall",NA
+45567338,"L02.31","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of buttock",NA
+45577016,"L02.432","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of left axilla",NA
+45596356,"L02.433","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of right upper limb",NA
+45601203,"L02.434","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of left upper limb",NA
+45601204,"L02.435","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of right lower limb",NA
+45572248,"L02.436","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of left lower limb",NA
+1569730,"L02.51","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of hand",NA
+45572249,"L02.511","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of right hand",NA
+45596357,"L02.512","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of left hand",NA
+45557688,"L02.519","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of unspecified hand",NA
+1569731,"L02.52","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle hand",NA
+45572250,"L02.521","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle right hand",NA
+45581922,"L02.522","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle left hand",NA
+1569732,"L02.6","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of foot",NA
+45601205,"L02.632","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of left foot",NA
+45605972,"L02.639","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of unspecified foot",NA
+1569734,"L02.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess, furuncle and carbuncle of other sites",NA
+45562528,"L02.818","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of other sites",NA
+1569736,"L02.82","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of other sites",NA
+45605973,"L02.92","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle, unspecified",NA
+45577021,"L02.93","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle, unspecified",NA
+1569739,"L03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis","Skin and soft tissue infections"
+1569740,"L03.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of finger and toe",NA
+45591622,"L03.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of finger",NA
+45601206,"L03.021","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of right finger",NA
+45567342,"L03.022","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of left finger",NA
+45586759,"L03.029","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of unspecified finger",NA
+45581923,"L03.03","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of toe",NA
+45533629,"L03.04","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of toe",NA
+45557692,"L03.113","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of right upper limb",NA
+1569748,"L03.3","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of trunk",NA
+45581927,"L03.31","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of trunk",NA
+45548188,"L03.311","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of abdominal wall",NA
+45577025,"L03.811","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of head [any part, except face]",NA
+45606415,"M86.011","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right shoulder",NA
+1571191,"M86.05","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, femur",NA
+45587165,"M86.051","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right femur",NA
+45601636,"M86.071","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right ankle and foot",NA
+45538960,"M86.131","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right radius and ulna",NA
+45548579,"M86.132","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left radius and ulna",NA
+45592036,"M86.169","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified tibia and fibula",NA
+1571206,"M86.24","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, hand",NA
+45572643,"M86.249","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, unspecified hand",NA
+45587169,"M86.261","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right tibia and fibula",NA
+45534031,"M86.262","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, left tibia and fibula",NA
+1571213,"M86.33","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, radius and ulna",NA
+1571214,"M86.34","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, hand",NA
+45596778,"M86.342","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left hand",NA
+45534032,"M86.349","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified hand",NA
+1571215,"M86.35","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, femur",NA
+45587171,"M86.351","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right femur",NA
+45534033,"M86.361","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, right tibia and fibula",NA
+45572645,"M86.362","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, left tibia and fibula",NA
+45606419,"M86.369","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, unspecified tibia and fibula",NA
+45543783,"M86.422","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, left humerus",NA
+45567761,"M86.451","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, right femur",NA
+45592043,"M86.529","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, unspecified humerus",NA
+1571230,"M86.54","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, hand",NA
+45587176,"M86.542","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, left hand",NA
+1571233,"M86.57","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic hematogenous osteomyelitis, ankle and foot",NA
+1571238,"M86.64","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, hand",NA
+1571241,"M86.67","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other chronic osteomyelitis, ankle and foot",NA
+45548670,"N45.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Epididymitis",NA
+45592139,"N45.2","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Orchitis",NA
+45534131,"N45.3","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Epididymo-orchitis",NA
+45587243,"N45.4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Abscess of epididymis or testis",NA
+35209355,"N61","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Inflammatory disorders of breast",NA
+37200892,"N61.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Mastitis without abscess",NA
+37200893,"N61.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Abscess of the breast and nipple",NA
+725446,"N61.22","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Granulomatous mastitis, left breast",NA
+725447,"N61.23","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Granulomatous mastitis, bilateral breast",NA
+45563182,"O86.22","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Infection of bladder following delivery",NA
+45592299,"O86.29","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other urinary tract infection following delivery",NA
+35210367,"O86.4","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pyrexia of unknown origin following delivery",NA
+35210368,"O86.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other specified puerperal infections",NA
+45597038,"O86.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Puerperal septic thrombophlebitis",NA
+45601896,"O86.89","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other specified puerperal infections",NA
+1572012,"P38","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Omphalitis of newborn",NA
+45577705,"P38.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Omphalitis with mild hemorrhage",NA
+45534348,"P38.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Omphalitis without hemorrhage",NA
+1572013,"P39","ICD10CM",NA,"Acute infections",NA,NA,"Other infections specific to the perinatal period",NA
+1567243,"A04","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other bacterial intestinal infections","Gastrointestinal infections"
+35205462,"A18.4","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Tuberculosis of skin and subcutaneous tissue",NA
+35205524,"A31.8","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other mycobacterial infections",NA
+35205525,"A31.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Mycobacterial infection, unspecified",NA
+1567271,"A32","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Listeriosis",NA
+45571425,"A37.80","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to other Bordetella species without pneumonia",NA
+45542529,"A37.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough due to other Bordetella species with pneumonia",NA
+1567280,"A37.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough, unspecified species",NA
+45566500,"A37.90","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough, unspecified species without pneumonia",NA
+45556897,"A37.91","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Whooping cough, unspecified species with pneumonia",NA
+1567281,"A38","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Scarlet fever",NA
+45561698,"A38.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Scarlet fever with otitis media",NA
+45605201,"A38.1","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Scarlet fever with myocarditis",NA
+1567291,"A43","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Nocardiosis",NA
+1567304,"A52","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Late syphilis",NA
+1567308,"A53","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Other and unspecified syphilis",NA
+35205594,"A53.0","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Latent syphilis, unspecified as early or late",NA
+35205595,"A53.9","ICD10CM","Bacterial infections","Chronic infections","Invasive bacterial infections",NA,"Syphilis, unspecified",NA
+1567309,"A54","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection",NA
+1567310,"A54.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of lower genitourinary tract without periurethral or accessory gland abscess",NA
+45556909,"A54.00","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal infection of lower genitourinary tract, unspecified",NA
+45561718,"A54.01","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal cystitis and urethritis, unspecified",NA
+45585923,"A54.02","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal vulvovaginitis, unspecified",NA
+45566514,"A54.32","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal iridocyclitis",NA
+45561719,"A54.33","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Gonococcal keratitis",NA
+45595590,"A54.39","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections|Bacterial infections without sepsis",NA,"Other gonococcal eye infection",NA
+45561721,"A59.01","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomonal vulvovaginitis",NA
+45547425,"A59.02","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomonal prostatitis",NA
+45537738,"A59.03","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Trichomonal cystitis and urethritis",NA
+45547426,"A59.09","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other urogenital trichomoniasis",NA
+1567326,"A69","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other spirochaetal infections",NA
+35205654,"A78","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Q fever",NA
+1567333,"A79","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other rickettsioses",NA
+35205674,"A83.3","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","St Louis encephalitis",NA
+35205675,"A83.4","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Australian encephalitis",NA
+35205676,"A83.5","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","California encephalitis",NA
+35205677,"A83.6","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Rocio virus disease",NA
+35205678,"A83.8","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Other mosquito-borne viral encephalitis",NA
+35205679,"A83.9","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Mosquito-borne viral encephalitis, unspecified",NA
+35205743,"B04","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Monkeypox",NA
+1567359,"B05","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Measles",NA
+1567361,"B06","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Rubella [German measles]",NA
+1567383,"B27","ICD10CM","Viral infections","Chronic infections",NA,"Herpesvirus (persistent infections)","Infectious mononucleosis",NA
+35205890,"B49","ICD10CM","Fungal infections",NA,NA,NA,"Unspecified mycosis",NA
+1567412,"B50","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Plasmodium falciparum malaria",NA
+1567413,"B51","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Plasmodium vivax malaria",NA
+35205914,"B57.5","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Chagas' disease (chronic) with other organ involvement",NA
+1567421,"B58","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Toxoplasmosis",NA
+1567426,"B65","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Schistosomiasis [bilharziasis]",NA
+1567435,"B70","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Diphyllobothriasis and sparganosis",NA
+1567436,"B71","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Other cestode infections",NA
+35205972,"B78.0","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Intestinal strongyloidiasis",NA
+35205973,"B78.1","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Cutaneous strongyloidiasis",NA
+35205974,"B78.7","ICD10CM","Parasitic infections","Chronic infections",NA,NA,"Disseminated strongyloidiasis",NA
+1567450,"B88","ICD10CM","Parasitic infections","Acute infections",NA,NA,"Other infestations",NA
+35206028,"B95.4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other streptococcus as the cause of diseases classified elsewhere",NA
+1568271,"G03","ICD10CM",NA,"Acute infections",NA,NA,"Meningitis due to other and unspecified causes",NA
+45562118,"H00.035","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Abscess of left lower eyelid",NA
+45596276,"J09.X1","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to identified novel influenza A virus with pneumonia",NA
+45543255,"J11.82","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with myocarditis",NA
+45538475,"J11.83","ICD10CM","Viral infections","Acute infections",NA,"Acute viral infections","Influenza due to unidentified influenza virus with otitis media",NA
+35208079,"J86.0","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pyothorax with fistula",NA
+35208080,"J86.9","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Pyothorax without fistula",NA
+1569522,"K02.5","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on pit and fissure surface",NA
+45601138,"K02.51","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on pit and fissure surface limited to enamel",NA
+45572180,"K02.52","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on pit and fissure surface penetrating into dentin",NA
+45581873,"K02.53","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on pit and fissure surface penetrating into pulp",NA
+1569523,"K02.6","ICD10CM","Bacterial infections","Chronic infections","Localised bacterial infections",NA,"Dental caries on smooth surface",NA
+1569579,"K35","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute appendicitis",NA
+45586757,"L02.53","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of hand",NA
+45596355,"L02.215","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of perineum",NA
+45567337,"L02.216","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of umbilicus",NA
+45562523,"L02.219","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of trunk, unspecified",NA
+45577012,"L02.22","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Furuncle of trunk",NA
+45567339,"L02.415","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of right lower limb",NA
+45538564,"L02.416","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of left lower limb",NA
+45567340,"L02.419","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cutaneous abscess of limb, unspecified",NA
+45562527,"L02.531","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of right hand",NA
+45572251,"L02.532","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of left hand",NA
+45538566,"L02.539","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Carbuncle of unspecified hand",NA
+45577022,"L03.011","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of right finger",NA
+45572253,"L03.012","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of left finger",NA
+1569745,"L03.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of face and neck",NA
+1569746,"L03.21","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis of face",NA
+45548186,"L03.211","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis of face",NA
+45538567,"L03.212","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of face",NA
+37200680,"L03.213","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Periorbital cellulitis",NA
+1569751,"L03.89","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of other sites",NA
+45562529,"L03.891","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of head [any part, except face]",NA
+45572258,"L03.898","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis of other sites",NA
+1569752,"L03.9","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis and acute lymphangitis, unspecified",NA
+45552971,"L03.90","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Cellulitis, unspecified",NA
+45562530,"L03.91","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphangitis, unspecified",NA
+35208419,"L04.0","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis of face, head and neck",NA
+35208420,"L04.1","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis of trunk",NA
+35208421,"L04.2","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Acute lymphadenitis of upper limb",NA
+1569758,"L08.8","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Other specified local infections of the skin and subcutaneous tissue",NA
+45543363,"L08.81","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Pyoderma vegetans",NA
+45548190,"L08.82","ICD10CM","Bacterial infections","Acute infections","Localised bacterial infections",NA,"Omphalitis not of newborn",NA
+1571190,"M86.04","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, hand",NA
+45548577,"M86.041","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Acute hematogenous osteomyelitis, right hand",NA
+45601639,"M86.152","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, left femur",NA
+45582321,"M86.159","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, unspecified femur",NA
+1571200,"M86.16","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, tibia and fibula",NA
+45548581,"M86.161","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Other acute osteomyelitis, right tibia and fibula",NA
+1571209,"M86.27","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, ankle and foot",NA
+45582323,"M86.271","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Subacute osteomyelitis, right ankle and foot",NA
+45553363,"M86.39","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic multifocal osteomyelitis, multiple sites",NA
+1571218,"M86.4","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus",NA
+45538965,"M86.40","ICD10CM","Bacterial infections","Acute infections","Invasive bacterial infections",NA,"Chronic osteomyelitis with draining sinus, unspecified site",NA
