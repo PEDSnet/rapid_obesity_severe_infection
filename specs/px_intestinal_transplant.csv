@@ -1,0 +1,44 @@
+concept_id,concept_name,concept_code,vocabulary_id
+40218350,Transplantation of small intestine allograft (Deprecated),S2052,HCPCS
+2721087,Transplantation of small intestine and liver allografts,S2053,HCPCS
+2785546,"Transplantation of Gastrointestinal System into Products of Conception, Percutaneous Approach",10Y03ZM,ICD10PCS
+2785562,"Transplantation of Gastrointestinal System into Products of Conception, Percutaneous Endoscopic Approach",10Y04ZM,ICD10PCS
+2785578,"Transplantation of Gastrointestinal System into Products of Conception, Via Natural or Artificial Opening",10Y07ZM,ICD10PCS
+2002904,Transplant of intestine,46.97,ICD9Proc
+2109131,"Backbench standard preparation of cadaver or living donor intestine allograft prior to transplantation, including mobilization and fashioning of the superior mesenteric artery and vein",44715,CPT4
+2109132,"Backbench reconstruction of cadaver or living donor intestine allograft prior to transplantation; venous anastomosis, each",44720,CPT4
+2109133,"Backbench reconstruction of cadaver or living donor intestine allograft prior to transplantation; arterial anastomosis, each",44721,CPT4
+4039377,Gastrointestinal tract transplantation,118158008,SNOMED
+4227299,Transplantation of large intestine,8773000,SNOMED
+44811540,CT of transplanted small intestine,913191000000106,SNOMED
+44811541,MRI of transplanted small intestine,913201000000108,SNOMED
+44811543,Magnetic resonance angiography of transplanted small intestine,913221000000104,SNOMED
+44811549,Fluoroscopy of transplanted small intestine with contrast,913281000000103,SNOMED
+44811554,Fluoroscopic angiography of transplanted small intestine with contrast,913321000000106,SNOMED
+44811558,Fluoroscopic venography of transplanted small intestine with contrast,913361000000103,SNOMED
+45887817,Intestinal allotransplantation,1007450,CPT4
+2752712,"Gastrointestinal System, Transplantation",0DY,ICD10PCS
+2869986,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Esophagus,0DY5,ICD10PCS
+2888074,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Esophagus @ Open,0DY50,ICD10PCS
+2843545,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Esophagus @ Open @ No Device,0DY50Z,ICD10PCS
+2815899,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Stomach,0DY6,ICD10PCS
+2838822,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Stomach @ Open,0DY60,ICD10PCS
+2815900,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Stomach @ Open @ No Device,0DY60Z,ICD10PCS
+2828772,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Small Intestine,0DY8,ICD10PCS
+2815901,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Small Intestine @ Open,0DY80,ICD10PCS
+2856556,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Small Intestine @ Open @ No Device,0DY80Z,ICD10PCS
+2752914,"Transplantation of Small Intestine, Allogeneic, Open Approach",0DY80Z0,ICD10PCS
+2752915,"Transplantation of Small Intestine, Syngeneic, Open Approach",0DY80Z1,ICD10PCS
+2752916,"Transplantation of Small Intestine, Zooplastic, Open Approach",0DY80Z2,ICD10PCS
+2828773,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Large Intestine,0DYE,ICD10PCS
+2856557,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Large Intestine @ Open,0DYE0,ICD10PCS
+2828774,Medical and Surgical @ Gastrointestinal System @ Transplantation @ Large Intestine @ Open @ No Device,0DYE0Z,ICD10PCS
+2752917,"Transplantation of Large Intestine, Allogeneic, Open Approach",0DYE0Z0,ICD10PCS
+2752918,"Transplantation of Large Intestine, Syngeneic, Open Approach",0DYE0Z1,ICD10PCS
+2752919,"Transplantation of Large Intestine, Zooplastic, Open Approach",0DYE0Z2,ICD10PCS
+40480467,Transplantation of intestine,441751006,SNOMED
+4207040,Transplantation of small intestine,56283009,SNOMED
+45890153,Backbench reconstruction of cadaver or living donor intestine allograft prior to transplantation,1007566,CPT4
+2109037,Intestinal allotransplantation; from cadaver donor,44135,CPT4
+2109038,Intestinal allotransplantation; from living donor,44136,CPT4
+2109039,"Removal of transplanted intestinal allograft, complete",44137,CPT4

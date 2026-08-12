@@ -1,0 +1,60 @@
+concept_id,concept_name,concept_code,vocabulary_id
+2721087,Transplantation of small intestine and liver allografts,S2053,HCPCS
+2003164,Liver transplant,50.5,ICD9Proc
+2003165,Auxiliary liver transplant,50.51,ICD9Proc
+2003166,Other transplant of liver,50.59,ICD9Proc
+4076862,Transplantation of liver,18027006,SNOMED
+4139049,Orthotopic transplantation of whole liver,426356008,SNOMED
+3531262,Other specified transplantation of liver,538521000000107,SNOMED
+3520160,Transplantation of liver NOS,595961000000105,SNOMED
+45765688,Doppler ultrasound of transplant liver,702690005,SNOMED
+44809584,Living donor liver transplantation,853761000000103,SNOMED
+44808390,Discussion about liver transplantation,858441000000104,SNOMED
+2109330,"Backbench reconstruction of cadaver or living donor liver graft prior to allotransplantation; arterial anastomosis, each",47147,CPT4
+2100972,Anesthesia for intraperitoneal procedures in upper abdomen including laparoscopy; liver transplant (recipient),00796,CPT4
+3662257,Fluoroscopy guided percutaneous needle biopsy of transplanted liver,1240311000000103,SNOMED
+3662258,Fluoroscopy guided transjugular biopsy of transplanted liver,1240321000000109,SNOMED
+40314618,Liver transplant,149473000,SNOMED
+4067458,Orthotopic liver transplant,174425003,SNOMED
+4067459,Heterotopic liver transplant,174426002,SNOMED
+4068633,Replacement of previous liver transplant,174427006,SNOMED
+4069128,Other specified transplantation of liver,174428001,SNOMED
+4067460,Transplantation of liver NOS,174429009,SNOMED
+40338928,Exploration liver (& transplanted),174451001,SNOMED
+44789810,Transplantation of liver cells,226941000000100,SNOMED
+3570218,Orthotopic transplantation of whole liver,226951000000102,SNOMED
+4125319,Exploration of liver transplant,235458006,SNOMED
+37397442,Doppler ultrasonography of transplanted liver,718078008,SNOMED
+44812168,Fluoroscopic angiography of transplanted liver with contrast,911391000000105,SNOMED
+44812173,Fluoroscopic angioplasty of transplanted liver,911481000000103,SNOMED
+44812175,Doppler ultrasonography of transplanted liver,911511000000109,SNOMED
+44812225,Ultrasonography guided biopsy of transplanted liver,911671000000103,SNOMED
+44812226,Magnetic resonance angiography of transplanted liver,911681000000101,SNOMED
+44812230,CT of transplanted liver,911771000000107,SNOMED
+44812231,CT of transplanted liver with contrast,911781000000109,SNOMED
+44812232,CT guided biopsy of transplanted liver,911791000000106,SNOMED
+44812233,Fluoroscopy guided percutaneous transjugular biopsy of transplanted liver,911801000000105,SNOMED
+44812235,MRI of transplanted liver,911811000000107,SNOMED
+2109327,"Backbench standard preparation of cadaver donor whole liver graft prior to allotransplantation, including cholecystectomy, if necessary, and dissection and removal of surrounding soft tissues to prepare the vena cava, portal vein, hepatic artery, and comm",47144,CPT4
+2109328,"Backbench standard preparation of cadaver donor whole liver graft prior to allotransplantation, including cholecystectomy, if necessary, and dissection and removal of surrounding soft tissues to prepare the vena cava, portal vein, hepatic artery, and comm",47145,CPT4
+2109329,"Backbench reconstruction of cadaver or living donor liver graft prior to allotransplantation; venous anastomosis, each",47146,CPT4
+2109326,"Backbench standard preparation of cadaver donor whole liver graft prior to allotransplantation, including cholecystectomy, if necessary, and dissection and removal of surrounding soft tissues to prepare the vena cava, portal vein, hepatic artery, and comm",47143,CPT4
+2109321,"Liver allotransplantation, orthotopic, partial or whole, from cadaver or living donor, any age",47135,CPT4
+2109322,"Liver allotransplantation; heterotopic, partial or whole, from cadaver or living donor, any age",47136,CPT4
+45889403,Liver allotransplantation (Deprecated),1007813,CPT4
+45890507,Liver Transplantation Procedures,1007811,CPT4
+45889404,"Backbench standard preparation of cadaver donor whole liver graft prior to allotransplantation, including cholecystectomy, if necessary, and dissection and removal of surrounding soft tissues to prepare the vena cava, portal vein, hepatic artery, and comm",1007820,CPT4
+45889221,Backbench reconstruction of cadaver or living donor liver graft prior to allotransplantation,1007824,CPT4
+2829428,Medical and Surgical @ Hepatobiliary System and Pancreas @ Transplantation @ Liver,0FY0,ICD10PCS
+2803798,Medical and Surgical @ Hepatobiliary System and Pancreas @ Transplantation @ Liver @ Open,0FY00,ICD10PCS
+2824286,Medical and Surgical @ Hepatobiliary System and Pancreas @ Transplantation @ Liver @ Open @ No Device,0FY00Z,ICD10PCS
+2750764,"Transplantation of Liver, Allogeneic, Open Approach",0FY00Z0,ICD10PCS
+2750765,"Transplantation of Liver, Syngeneic, Open Approach",0FY00Z1,ICD10PCS
+2750766,"Transplantation of Liver, Zooplastic, Open Approach",0FY00Z2,ICD10PCS
+42690428,Pretransplant evaluation of liver recipient,1076381000000104,SNOMED
+42690438,Pretransplant evaluation of live liver donor,1076501000000100,SNOMED
+3524663,Orthotopic transplantation of liver NEC,233331000000102,SNOMED
+4083113,US scan of transplant liver,241472007,SNOMED
+4099299,Liver transplant with recipient hepatectomy,27280000,SNOMED
+4101838,Liver transplant without recipient hepatectomy,28009009,SNOMED
+4233677,"Anesthesia for liver transplant, recipient",90651007,SNOMED

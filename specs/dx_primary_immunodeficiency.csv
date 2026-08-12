@@ -1,0 +1,82 @@
+concept_id,n,icd10_code,icd10_name,ancestor_code,ancestor_name,concept_code,concept_name,vocabulary_id
+433171,2515,D80.2,Selective deficiency of immunoglobulin A [IgA],190979003,Selective immunoglobulin A deficiency,190979003,Selective immunoglobulin A deficiency,SNOMED
+29783,250,D81.9,"Combined immunodeficiency, unspecified",442459007,Combined immunodeficiency disease,31323000,Severe combined immunodeficiency disease,SNOMED
+4100976,62,D81.9,"Combined immunodeficiency, unspecified",442459007,Combined immunodeficiency disease,190997006,Severe combined immunodeficiency with low T- and B-cell numbers,SNOMED
+4101448,21,D81.9,"Combined immunodeficiency, unspecified",442459007,Combined immunodeficiency disease,190998001,Severe combined immunodeficiency with low or normal B-cell numbers,SNOMED
+4261471,43,D81.9,"Combined immunodeficiency, unspecified",442459007,Combined immunodeficiency disease,44940001,Adenosine deaminase deficiency,SNOMED
+40483560,813,D81.9,"Combined immunodeficiency, unspecified",442459007,Combined immunodeficiency disease,442459007,Combined immunodeficiency disease,SNOMED
+435228,1479,D83.9,"Common variable immunodeficiency, unspecified",23238000,Common variable agammaglobulinemia,23238000,Common variable agammaglobulinemia,SNOMED
+4098625,33,D83.9,"Common variable immunodeficiency, unspecified",23238000,Common variable agammaglobulinemia,191011000,Common variable immunodeficiency with predominant abnormalities of B-cell numbers and functions,SNOMED
+4101452,43,D83.9,"Common variable immunodeficiency, unspecified",23238000,Common variable agammaglobulinemia,191012007,Common variable immunodeficiency with predominant immunoregulatory T-cell disorders,SNOMED
+29783,250,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,31323000,Severe combined immunodeficiency disease,SNOMED
+432287,86,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,82286005,Hyperimmunoglobulin M syndrome,SNOMED
+432289,3154,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,47318007,Drug-induced neutropenia,SNOMED
+432297,797,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,191347008,Cyclical neutropenia,SNOMED
+432589,1286,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,46359005,Neutropenia associated with infectious disease,SNOMED
+433171,2515,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190979003,Selective immunoglobulin A deficiency,SNOMED
+433740,8992,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234532001,Immunodeficiency disorder,SNOMED
+434893,162,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190980000,Selective immunoglobulin M deficiency,SNOMED
+434895,649,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,89655007,Congenital neutropenia,SNOMED
+435228,1479,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,23238000,Common variable agammaglobulinemia,SNOMED
+436957,426,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,267543009,Functional disorders of polymorphonuclear neutrophils,SNOMED
+440689,825,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,17182001,Agranulocytosis,SNOMED
+440982,123,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,36070007,Wiskott-Aldrich syndrome,SNOMED
+4008700,70,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,111585004,Neutropenia associated with autoimmune disease,SNOMED
+4019094,56,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,116133005,Congenital agammaglobulinemia,SNOMED
+4030703,34,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,14333004,Alloimmune neonatal neutropenia,SNOMED
+4077581,54,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,18827005,Complement abnormality,SNOMED
+4083784,488,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,24743004,Complement deficiency disease,SNOMED
+4085181,48,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,247860002,Familial neutropenia,SNOMED
+4087380,146,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,24419001,Disorder of complement,SNOMED
+4095623,33,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,248693006,Chronic idiopathic neutropenia,SNOMED
+4098617,32,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190959006,Hemophagocytic lymphohistiocytosis due to infection,SNOMED
+4098625,33,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,191011000,Common variable immunodeficiency with predominant abnormalities of B-cell numbers and functions,SNOMED
+4098626,12,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,191018006,Lymphocyte function antigen-1 defect,SNOMED
+4100858,440,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190981001,Selective immunoglobulin G deficiency,SNOMED
+4100976,62,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190997006,Severe combined immunodeficiency with low T- and B-cell numbers,SNOMED
+4100982,23,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,191008001,Immunodeficiency following hereditary defective response to Epstein-Barr virus,SNOMED
+4101447,12,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190995003,Thymic aplasia or dysplasia with immunodeficiency,SNOMED
+4101448,21,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,190998001,Severe combined immunodeficiency with low or normal B-cell numbers,SNOMED
+4101452,43,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,191012007,Common variable immunodeficiency with predominant immunoregulatory T-cell disorders,SNOMED
+4119158,8957,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,303011007,Neutropenic disorder,SNOMED
+4120629,11,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234546001,Immunoglobulin G2 deficiency,SNOMED
+4121123,706,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234437005,Hemophagocytic lymphohistiocytosis,SNOMED
+4121279,11,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234540007,Selective immunoglobulin E deficiency,SNOMED
+4121280,83,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234544003,Immunoglobulin subclass deficiency,SNOMED
+4121282,14,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234549008,Immunoglobulin G4 deficiency,SNOMED
+4121284,220,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234556002,Specific antibody deficiency,SNOMED
+4121290,12,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234599007,Complement 2 deficiency,SNOMED
+4122339,377,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234645009,Drug-induced immunodeficiency,SNOMED
+4123088,51,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234558001,Anti-haemophilus influenzae B polysaccharide antibody deficiency,SNOMED
+4125635,435,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234425008,Autoimmune neutropenia,SNOMED
+4125798,22,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234550008,Immunoglobulin G1 deficiency,SNOMED
+4125800,18,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234557006,Anti-polysaccharide antibody deficiency,SNOMED
+4125801,276,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234559009,Anti-pneumococcal polysaccharide antibody deficiency,SNOMED
+4125813,25,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,234600005,Complement 4 deficiency,SNOMED
+4140977,438,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,33286000,Secondary immune deficiency disorder,SNOMED
+4161829,21,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,398250003,Familial hemophagocytic lymphohistiocytosis,SNOMED
+4163333,1993,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,29260007,Immunoglobulin A deficiency,SNOMED
+4177007,252,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,50926003,Hyperimmunoglobulin E syndrome,SNOMED
+4219003,121,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,417167007,Immunoglobulin deficiency,SNOMED
+4230184,217,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,88714009,Transient hypogammaglobulinemia of infancy,SNOMED
+4232178,93,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,89454001,Shwachman syndrome,SNOMED
+4239314,97,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,58606001,Primary immune deficiency disorder,SNOMED
+4261471,43,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,44940001,Adenosine deaminase deficiency,SNOMED
+4263109,24,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,36138009,Congenital immunodeficiency disease,SNOMED
+4267414,71,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,62479008,AIDS,SNOMED
+4276649,351,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,65623009,Immune neutropenia,SNOMED
+4279923,73,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,65880007,X-linked agammaglobulinemia,SNOMED
+4285430,57,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,68504005,Ataxia-telangiectasia syndrome,SNOMED
+4294302,204,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,402792003,T-lymphocyte immunodeficiency,SNOMED
+4300463,11,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,403835002,X-linked hyper-IgM syndrome,SNOMED
+4300478,138,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,387759001,Chronic granulomatous disease,SNOMED
+4307793,94,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,82966003,Hereditary angioedema,SNOMED
+4325546,142,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,430478003,Macrophage activation syndrome,SNOMED
+35624757,2246,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,767658000,Neutropenia due to and following chemotherapy,SNOMED
+36674945,12,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,770942003,Kostmann syndrome,SNOMED
+37016159,236,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,1.26E+13,Immunoglobulin G deficiency,SNOMED
+37110165,20,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,724276006,"X-linked immune dysregulation, polyendocrinopathy, enteropathy syndrome",SNOMED
+37311774,19,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,818950005,Blau syndrome,SNOMED
+40483560,813,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,442459007,Combined immunodeficiency disease,SNOMED
+42537750,36,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,737307003,Natural-killer cell deficiency,SNOMED
+45773094,33,D84.9,"Immunodeficiency, unspecified",234532001,Immunodeficiency disorder,703538003,Mannose-binding lectin deficiency,SNOMED

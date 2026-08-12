@@ -14,7 +14,6 @@
 *.html
 *.html.gpg
 *.code-workspace
-*.md
 *.gpg
 .#*
 .Rproj.user
@@ -22,3 +21,4 @@
 **/docs/**
 **/reporting/**.html
 **/reporting/**.html.gpg
+**/data/**

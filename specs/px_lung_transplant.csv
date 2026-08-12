@@ -1,0 +1,103 @@
+concept_id,concept_name,concept_code,vocabulary_id
+2001372,Lung transplant,33.5,ICD9Proc
+2001373,"Lung transplantation, not otherwise specified",33.50,ICD9Proc
+2001374,Unilateral lung transplantation,33.51,ICD9Proc
+2001375,Bilateral lung transplantation,33.52,ICD9Proc
+2001376,Combined heart-lung transplantation,33.6,ICD9Proc
+4067712,Other specified transplantation of lung,173167009,SNOMED
+4070878,Transplantation of lung NOS,173168004,SNOMED
+4337611,Single lung transplant,232657004,SNOMED
+4337612,Double lung transplant,232658009,SNOMED
+4339619,Double lung transplant as a block,232659001,SNOMED
+4335479,Bilateral sequential single lung transplant,232660006,SNOMED
+40432756,Heart and heart-lung transplant,232971009,SNOMED
+3533169,Other specified transplantation of heart and lung,568721000000106,SNOMED
+44808388,Discussion about lung transplantation,858401000000102,SNOMED
+4337138,Transplant of lung,88039007,SNOMED
+4228818,Anesthesia for heart/lung transplant,8835008,SNOMED
+42690432,Pretransplant evaluation of heart and lung recipient,1076431000000105,SNOMED
+42690437,Pretransplant evaluation of live lung donor,1076491000000106,SNOMED
+40313038,Lung transplant,149133003,SNOMED
+4017743,Allotransplant of heart and lung,174802006,SNOMED
+4017744,Revision of transplantation of heart and lung,174803001,SNOMED
+4018422,Other specified transplantation of heart and lung,174804007,SNOMED
+4020367,Transplantation of heart and lung NOS,174805008,SNOMED
+4138959,Heart-lung transplant with recipient cardiectomy-pneumonectomy,32477003,SNOMED
+4178637,Transplantation of single lobe of lung,429332008,SNOMED
+3519980,Transplantation of heart and lung NOS,586341000000100,SNOMED
+2100876,Anesthesia for heart transplant or heart/lung transplant,00580,CPT4
+45887574,"Lung transplant, double (bilateral sequential or en bloc)",1006041,CPT4
+45889387,"Backbench standard preparation of cadaver donor lung allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare pulmonary venous/atrial cuff, pulmonary artery, and bronchus",1006044,CPT4
+45887679,Heart/Lung Transplantation Procedures,1006332,CPT4
+2107477,"Backbench standard preparation of cadaver donor heart/lung allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare aorta, superior vena cava, inferior vena cava, and trachea for implantation",33933,CPT4
+2107478,Heart-lung transplant with recipient cardiectomy-pneumonectomy,33935,CPT4
+2721090,Lobar lung transplantation,S2060,HCPCS
+2721091,"Donor lobectomy (lung) for transplantation, living donor",S2061,HCPCS
+2844345,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Right",0BYC,ICD10PCS
+2884336,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Right @ Open",0BYC0,ICD10PCS
+2798773,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Right @ Open @ No Device",0BYC0Z,ICD10PCS
+2741958,"Transplantation of Right Upper Lung Lobe, Allogeneic, Open Approach",0BYC0Z0,ICD10PCS
+2741959,"Transplantation of Right Upper Lung Lobe, Syngeneic, Open Approach",0BYC0Z1,ICD10PCS
+2741960,"Transplantation of Right Upper Lung Lobe, Zooplastic, Open Approach",0BYC0Z2,ICD10PCS
+2875973,"Medical and Surgical @ Respiratory System @ Transplantation @ Middle Lung Lobe, Right",0BYD,ICD10PCS
+2821564,"Medical and Surgical @ Respiratory System @ Transplantation @ Middle Lung Lobe, Right @ Open",0BYD0,ICD10PCS
+2816707,"Medical and Surgical @ Respiratory System @ Transplantation @ Middle Lung Lobe, Right @ Open @ No Device",0BYD0Z,ICD10PCS
+2741961,"Transplantation of Right Middle Lung Lobe, Allogeneic, Open Approach",0BYD0Z0,ICD10PCS
+2741962,"Transplantation of Right Middle Lung Lobe, Syngeneic, Open Approach",0BYD0Z1,ICD10PCS
+2741963,"Transplantation of Right Middle Lung Lobe, Zooplastic, Open Approach",0BYD0Z2,ICD10PCS
+2829396,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Right",0BYF,ICD10PCS
+2849712,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Right @ Open",0BYF0,ICD10PCS
+2857365,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Right @ Open @ No Device",0BYF0Z,ICD10PCS
+2741964,"Transplantation of Right Lower Lung Lobe, Allogeneic, Open Approach",0BYF0Z0,ICD10PCS
+2741965,"Transplantation of Right Lower Lung Lobe, Syngeneic, Open Approach",0BYF0Z1,ICD10PCS
+2741966,"Transplantation of Right Lower Lung Lobe, Zooplastic, Open Approach",0BYF0Z2,ICD10PCS
+2803964,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Left",0BYG,ICD10PCS
+2849713,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Left @ Open",0BYG0,ICD10PCS
+2816708,"Medical and Surgical @ Respiratory System @ Transplantation @ Upper Lung Lobe, Left @ Open @ No Device",0BYG0Z,ICD10PCS
+2741967,"Transplantation of Left Upper Lung Lobe, Allogeneic, Open Approach",0BYG0Z0,ICD10PCS
+2741968,"Transplantation of Left Upper Lung Lobe, Syngeneic, Open Approach",0BYG0Z1,ICD10PCS
+2741969,"Transplantation of Left Upper Lung Lobe, Zooplastic, Open Approach",0BYG0Z2,ICD10PCS
+2829397,Medical and Surgical @ Respiratory System @ Transplantation @ Lung Lingula,0BYH,ICD10PCS
+2857366,Medical and Surgical @ Respiratory System @ Transplantation @ Lung Lingula @ Open,0BYH0,ICD10PCS
+2875974,Medical and Surgical @ Respiratory System @ Transplantation @ Lung Lingula @ Open @ No Device,0BYH0Z,ICD10PCS
+2741970,"Transplantation of Lung Lingula, Allogeneic, Open Approach",0BYH0Z0,ICD10PCS
+2741971,"Transplantation of Lung Lingula, Syngeneic, Open Approach",0BYH0Z1,ICD10PCS
+2741972,"Transplantation of Lung Lingula, Zooplastic, Open Approach",0BYH0Z2,ICD10PCS
+2849714,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Left",0BYJ,ICD10PCS
+2829398,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Left @ Open",0BYJ0,ICD10PCS
+2870631,"Medical and Surgical @ Respiratory System @ Transplantation @ Lower Lung Lobe, Left @ Open @ No Device",0BYJ0Z,ICD10PCS
+2741973,"Transplantation of Left Lower Lung Lobe, Allogeneic, Open Approach",0BYJ0Z0,ICD10PCS
+2741974,"Transplantation of Left Lower Lung Lobe, Syngeneic, Open Approach",0BYJ0Z1,ICD10PCS
+2741975,"Transplantation of Left Lower Lung Lobe, Zooplastic, Open Approach",0BYJ0Z2,ICD10PCS
+2798774,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Right",0BYK,ICD10PCS
+2821565,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Right @ Open",0BYK0,ICD10PCS
+2857367,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Right @ Open @ No Device",0BYK0Z,ICD10PCS
+2741976,"Transplantation of Right Lung, Allogeneic, Open Approach",0BYK0Z0,ICD10PCS
+2741977,"Transplantation of Right Lung, Syngeneic, Open Approach",0BYK0Z1,ICD10PCS
+2741978,"Transplantation of Right Lung, Zooplastic, Open Approach",0BYK0Z2,ICD10PCS
+2829399,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Left",0BYL,ICD10PCS
+2889174,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Left @ Open",0BYL0,ICD10PCS
+2816709,"Medical and Surgical @ Respiratory System @ Transplantation @ Lung, Left @ Open @ No Device",0BYL0Z,ICD10PCS
+2741979,"Transplantation of Left Lung, Allogeneic, Open Approach",0BYL0Z0,ICD10PCS
+2741980,"Transplantation of Left Lung, Syngeneic, Open Approach",0BYL0Z1,ICD10PCS
+2741981,"Transplantation of Left Lung, Zooplastic, Open Approach",0BYL0Z2,ICD10PCS
+2803965,"Medical and Surgical @ Respiratory System @ Transplantation @ Lungs, Bilateral",0BYM,ICD10PCS
+2821566,"Medical and Surgical @ Respiratory System @ Transplantation @ Lungs, Bilateral @ Open",0BYM0,ICD10PCS
+2897107,"Medical and Surgical @ Respiratory System @ Transplantation @ Lungs, Bilateral @ Open @ No Device",0BYM0Z,ICD10PCS
+2741982,"Transplantation of Bilateral Lungs, Allogeneic, Open Approach",0BYM0Z0,ICD10PCS
+2741983,"Transplantation of Bilateral Lungs, Syngeneic, Open Approach",0BYM0Z1,ICD10PCS
+2741984,"Transplantation of Bilateral Lungs, Zooplastic, Open Approach",0BYM0Z2,ICD10PCS
+44790094,Single lobe lung transplant,226461000000108,SNOMED
+3532023,Transplantation of lung NOS,550501000000102,SNOMED
+3532304,Other specified transplantation of lung,555141000000100,SNOMED
+4269789,Autotransplant of lung,62511003,SNOMED
+44806160,Allotransplantation of lobe of lung from live donor,820361000000105,SNOMED
+3656032,Pretransplant evaluation of lung recipient,871483001,SNOMED
+45889635,Lung Transplantation Procedures,1006036,CPT4
+45887717,"Lung transplant, single",1006038,CPT4
+2106871,"Lung transplant, single; without cardiopulmonary bypass",32851,CPT4
+2106882,"Lung transplant, single; with cardiopulmonary bypass",32852,CPT4
+2106883,"Lung transplant, double (bilateral sequential or en bloc); without cardiopulmonary bypass",32853,CPT4
+2106884,"Lung transplant, double (bilateral sequential or en bloc); with cardiopulmonary bypass",32854,CPT4
+2106885,"Backbench standard preparation of cadaver donor lung allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare pulmonary venous/atrial cuff, pulmonary artery, and bronchus; unilateral",32855,CPT4
+2106886,"Backbench standard preparation of cadaver donor lung allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare pulmonary venous/atrial cuff, pulmonary artery, and bronchus; bilateral",32856,CPT4

@@ -19,9 +19,9 @@ source(file.path(Sys.getenv("HOME"), "Projects", "srcr_credentials", "set_httr_c
 ## Start your argos session
 trino_session <- argos$new('trino_session')$init_session(db_src = srcr(paths = file.path(Sys.getenv("HOME"), "Projects", "srcr_credentials", Sys.getenv("PEDSNET_TRINO_CONFIG"))),
                                                          base_dir = getwd(),
-                                                         cdm_schema = 'pedsnet_dcc_v61',
-                                                         vocabulary_schema = 'v60_vocabulary',
-                                                         results_schema = "rapid_obesity_v61", # 'usdhub_chop_pilot_dq',
+                                                         cdm_schema = 'pedsnet_dcc_v62',
+                                                         vocabulary_schema = 'v62_vocabulary',
+                                                         results_schema = "rapid_obesity_v62", # 'usdhub_chop_pilot_dq',
                                                          cdm = 'pedsnet',
                                                          table_case = 'lower',
                                                          results_name_tag = "", 

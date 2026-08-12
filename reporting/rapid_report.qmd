@@ -1,0 +1,425 @@
+---
+title: "RAPID Project: Obesity and Subsequent Severe Infectious Infections"
+author: "Nhat Nguyen \n PEDSnet Coordinating Center"
+date: "`r format(Sys.time(), '%B %d, %Y')`"
+format:
+  html:
+    page-layout: full
+    embed-resources: true
+    smooth-scroll: true
+    fig-cap: TRUE
+    df-print: paged
+    toc: TRUE
+    toc-depth: 5
+    toc-collapsed: TRUE
+    toc-float: TRUE
+    toc-location: left
+    number-sections: TRUE
+    number-depth: 3
+    output-file: rapid_obesity_severe_infection
+    output-ext: "html"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 10, fig.height = 6, fig.align = "center")
+
+require(tidyr)
+require(argos)
+require(srcr)
+require(knitr)
+require(kableExtra)
+require(stringr)
+require(tibble)
+require(ggplot2)
+require(table1)
+require(tidyverse)
+require(broom) # for tidy function
+require(zoo) #for rolling avg
+library(cobalt) #for love plot
+library(lme4)
+library(sandwich) # for cluster roburst se estimates
+library(lmtest)
+library(emmeans)
+require(gtsummary)
+library(gt)
+
+library(survival)
+library(survminer)
+library(ggsurvfit)
+require(forestplot)
+require(broom.mixed) # plot plot_summs and export_summs
+require(sjPlot)
+require(jtools)
+require(gridExtra)
+require(scales) # to start geom_bar() from non-zero base
+library(ggalluvial) #sanky-diagram
+require(mstate) #plot comp risk models
+library(tidycmprsk) # for cumulative incidence with competing risk
+require(GGally) # to plot pairwise correlation
+
+# Default taken from R notebook behavior: when knitting, wd will always be location of notebook
+Sys.setenv("PEDSNET_TRINO_CONFIG" = "srcr_json_config_trino_v61.json")
+Sys.setenv("RUNNING_REPORT" = TRUE) 
+
+tryCatch(source('../site/setup_argos.R'),
+         error = function (e) message(e)) # May not be able to make db connection
+
+base_dir = "."
+if(Sys.getenv("RUNNING_REPORT") == "TRUE"){
+    base_dir = ".."
+} 
+```
+
+```{r functions, include=FALSE}
+prettify_kable <- function(data) {
+  rslt <- data %>% kable(digits = 4, format.args = list(big.mark = ','))
+  if (knitr::is_html_output()) rslt <- rslt %>%
+      kable_styling(bootstrap_options = c("striped", "hover")) %>%
+      column_spec(1, bold = T, border_right = T)
+  rslt
+}
+
+my.render.cont <- function(x) {
+    with(stats.apply.rounding(stats.default(x), digits=2), c("",
+        "Mean (SD)"=sprintf("%s (&plusmn; %s)", MEAN, SD), 
+        "Median (IQR)"=sprintf("%s [%s, %s]", MEDIAN, Q1, Q3)))
+}
+
+pvalue <- function(x, ...) {
+    # Construct vectors of data y, and groups (strata) g
+    y <- unlist(x)
+    g <- factor(rep(1:length(x), times=sapply(x, length)))
+    no_groups = length(unique(g))
+
+    if (is.numeric(y) & no_groups == 2) {
+        # For numeric variables, perform a standard 2-sample t-test
+        p <- t.test(y ~ g)$p.value
+    } else if (is.numeric(y) & no_groups >2) {
+        # For numeric variables with more than 2 populations perform an anova tests
+        anova_result <- aov(y ~ g)
+        p <- summary(anova_result)[[1]][["Pr(>F)"]][1]
+    } else {
+        # For categorical variables, perform a chi-squared test of independence
+        p <- chisq.test(table(y, g))$p.value
+    }
+    # Format the p-value, using an HTML entity for the less-than sign.
+    # The initial empty string places the output on the line below the variable label.
+    c("", sub("<", "&lt;", format.pval(p, digits=3, eps=0.001)))
+}
+
+```
+
+- <span style="background-color: yellow;">This report contains small cell counts, please do not distribute outside of the study team. </span>
+
+# DAP
+- Link to the study [DAP](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B4A8D4254-D83D-4A6C-8683-98725AADA6CB%7D&file=infectious_infections_dx_final.csv&action=default&mobileredirect=true)
+
+# Codesets
+- [Infectious Infections by type and chronicity](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B4A8D4254-D83D-4A6C-8683-98725AADA6CB%7D&file=infectious_infections_dx_final.csv&action=default&mobileredirect=true) (adapted from Nyberg et al.)
+- [Cancer dx](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7BFE6566BD-E382-4C69-A041-78A9F73CDB46%7D&file=dx_cancer.csv&action=default&mobileredirect=true)
+- [Asthma dx](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B44647EDC-DC76-446F-BA67-5D4D86B60FF1%7D&file=dx_asthma.csv&action=default&mobileredirect=true)
+- [Type II diabetes dx](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7BC2768E1E-57D0-432C-9BDC-F8AAE96708BA%7D&file=dx_type_2_diabetes_final.csv&action=default&mobileredirect=true)
+- [HIV dx](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7BA538D42F-C5E3-4ECB-BA6B-7F4FDC77989B%7D&file=dx_hiv.csv&action=default&mobileredirect=true)
+- [Primary Immunodeficiency dx](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B7A95CE7B-C59E-4FFB-93AA-8552130F138A%7D&file=dx_primary_immunodeficiency.csv&action=default&mobileredirect=true)
+- [Solid-organ transplant px](https://chop365.sharepoint.com/teams/RSCH-ACRC/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x012000A62DF887F8FF2949B198F5AFB6707576&id=%2Fteams%2FRSCH%2DACRC%2FShared%20Documents%2FPEDSnet%2FPEDSnet%20Studies%2FActive%20Studies%2FHigh%20Impact%20Rapid%20Research%2FHIRR%2D%20Obesity%20and%20Serious%20Infection%2Fcodesets): heart, liver, lung, kidney, and intestinal transplants
+- [Hematopoiectic transplant px](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B6B139A0F-CBB9-4492-9EFD-ECEFCE852452%7D&file=px_hematopoietic_transplant.csv&action=default&mobileredirect=true)
+- [Eczema](https://chop365.sharepoint.com/:x:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7B4CC21B7B-F496-4082-B765-0FF77C5BDFF7%7D&file=dx_atopic_dermatitis.csv&action=default&mobileredirect=true)
+
+# Study Design
+- This is a retrospective, multicenter cohort study using PEDSnet OMOP CDM. 
+- Cohort entry (index) date (CED): first outpatient encounter with a valid height and weight measurements from Jan 1, 2016 to Dec 31, 2023. 
+- Study Period: Jan 1, 2016 to Dec 31, 2023 with infection follow-up through Dec 31, 2025. 
+- Reporting will follow the STROBE guideline for cohort studies.
+- **PEDSnet dcc version 6.2**
+
+    **Inclusion criteria**
+    - Age between 2 and 18 years old at CED
+    - At least one outpatient encounter recording both height and weight between Jan 1,2016 and Dec 31, 2023
+    - At least 1 in-person outpatient visit within 36 months before CED 
+    - Index BMI category classified per AAP/CDC criteria: healthy weight (BMI ≥ 5th percentile to <85th percentile), overweight (BMI ≥ 85th percentile to <95th percentile), obesity class 1 (≥95th percentile and BMI <120% of the 95th percentile), obesity class 2 (≥120% of the 95th percentile and <140% of the 95th percentile or BMI ≥35 kg/m² and BMI <40 kg/m2, whichever is lower for age and sex), and obesity class 3 (BMI ≥140% of the 95th percentile or BMI ≥40 kg/m², whichever is lower). 
+
+    **Exclusion criteria**
+    - BMI <5th percentile for age and sex (underweight) and implausible BMI (need to define a value), excluded as in the original study given anticipated small numbers and a distinct risk mechanism
+    - Infection-related ED visit or hospitalization within 12 months before the index BMI assessment. 
+    - Patients with any of the following conditions at or before CED: Primary immunodeficiency, active malignancy, solid-organ or hematopoietic stem-cell transplant, or HIV diagnosed. 
+
+# Attrition
+- <span style="background-color: yellow;">Many patients made it to the final cohort just by having at least 2 visits within 12 months. </span>
+
+```{r attrition}
+results_tbl("attrition_table_v62") %>%
+    collect() %>%
+    filter(!step %in% c(7.0, 7.1, 8.1, 9.1)) %>%
+    # drop step 7
+    mutate(step = case_when(step == 8 ~ 7, 
+                            step == 9 ~ 8, 
+                            TRUE ~ step)) %>%
+    mutate(cohort = case_when(step == 7 ~ "(6) exclude patients with a severe infectious infection within 36 months before BMI date", 
+                            step == 8 ~ "(7) excludes patients <2 or >=18 years old at the time of BMI index", 
+                            TRUE ~ cohort)) %>%
+    pivot_longer(cols = c("total":"seattle"), names_to = "site") %>%
+    mask_site() %>% select(-site) %>%
+    arrange(step, site_masked) %>%
+    pivot_wider(names_from = "site_masked", values_from = "value") %>%
+    select(step, cohort, total, 
+            "Site_1", "Site_2":"Site_9", 
+            "Site_10") %>%
+    prettify_kable()
+```
+
+![Attrition flow chart](../results/figures/attrition_diagram.png)
+
+# Cohort Characterisitcs
+- Please refer to the table of covariates in the [DAP](https://chop365.sharepoint.com/:w:/r/teams/RSCH-ACRC/_layouts/15/Doc.aspx?sourcedoc=%7BB0637BB8-9425-46CD-89FE-3765D5650FF8%7D&file=Rapid%20Obesity%20DAP%2006182026.docx&action=default&mobileredirect=true) for specific details. 
+
+- - <span style="background-color: yellow;"> All cell counts less than 5 will have to be masked in the final publication. </span>
+
+```{r table_1}
+# errors are mostly due to column type (e.g. logical vs character)
+table1 <- summary_table_Trino(continuous_vars = c("age_at_index", "bmi", "follow_up_yrs"),
+                    categorical_vars = c("age_group_at_index", "race_eth", "gender_concept_name", 
+                                        "bmi_category", "complex_chronic_flag", #"progressive_flag", 
+                                        "adi_quintiles", "acg_quantile", "eczema_flag", "diabetes_flag", 
+                                        "asthma_flag", 
+                                        "insurance_type", "site_masked", "index_period"),
+                    table_name = "analytics_dataset")
+
+table1$continuous_formatted %>%
+    select(-n) %>%
+    union(table1$categorical_formatted) %>%
+    mutate(variable = case_when(variable == "gender_concept_name" ~ "Sex",
+                            variable == "follow_up_yrs" ~ "Follow-up time (yrs)",
+                            variable == "complex_chronic_flag" ~ "PMCA Complex Chronic",
+                            variable == "progressive_flag" ~ "PMCA Progressive",
+                            variable == "age_at_index" ~ "Age at BMI index (years)",
+                            variable == "bmi" ~ "BMI",
+                            variable == "age_group_at_index" ~ "Age group at BMI index",
+                            variable == "eczema_flag" ~ "Baseline eczema",
+                            variable == "acg_quantile" ~ "ACG DxPM Quantiles", 
+                            variable == "age_group_at_index" ~ "Age group at BMI index",
+                            TRUE ~ variable)) %>%
+    arrange(variable) %>%
+    group_by(variable) %>%
+    gt(rowname_col = "statistic") %>%
+    tab_stubhead(label = "Variable") %>%
+    cols_label(value = paste0("N = (", table1$continuous_formatted %>% distinct(n) %>% pull(), ")")) %>%
+    tab_options(row_group.as_column = FALSE)
+```
+
+# Aim 1
+- Among children and adolescents 2 to <18 years old with a valid outpatient BMI assessment, estimate the exposure-response association between baseline BMI category (healthy weight [reference], overweight, and obesity classes 1–3, defined per AAP/CDC percentile-based criteria) and risk of incident serious infection (a qualifying ED to inpatient visit or hospitalization), replicating the adult BMI-infection gradient in a pediatric population (Figure 1 & 2 from Nyberg et al)
+
+```{r outcome_checks}
+# Without accounting for time to infection, this is what we got, not so bad. 
+# analytics_tbl %>%
+#     group_by(bmi_category, severe_infection) %>%
+#     summarise(n_sev_dx=n()) %>% ungroup() %>%
+#     group_by(bmi_category) %>%
+#     mutate(total = sum(n_sev_dx)) %>% collect() %>%
+#     mutate(pct = n_sev_dx/total*100) %>%
+#     filter(severe_infection == "Severe infection")
+
+# analytics_tbl %>%
+#     mutate(incident_infection = if_else(is.na(incident_infection_date), FALSE, TRUE)) %>%
+#     group_by(bmi_category, incident_infection) %>%
+#     summarise(n_dx=n()) %>% ungroup() %>%
+#      group_by(bmi_category) %>%
+#     mutate(total = sum(n_dx)) %>% collect() %>%
+#     mutate(pct = n_dx/total*100) %>%
+#     filter(incident_infection)
+
+```
+
+## Association between BMI category and risk of severe infectious disease
+- Age and sex-adjusted Cox proportional hazards regression for time from index BMI assessment to **incident severe infection**, censoring at the earliest of outcome:
+    - time of last visit
+    - end of study period 12/31/2025
+    - death
+    - first severe infection (ED to inpatient or hospitalization visit)
+- Base model is age- and sex- adjusted. 
+- Multivariate fits include adjustments in addition to age and sex for:
+    - Obesity class 1-3
+    - Obesity (class 1-3 combined)
+
+## Obesity class 1-3
+![Association between BMI categories and risk of severe infectious diseases after multivariate adjustments](../results/figures/severe_infection_cox_forest_plot.png)
+
+## Obesity combined
+![Association between BMI categories and risk of severe infectious diseases after multivariate adjustments](../results/figures/severe_infection_cox_forest_plot_obesity_combined.png)
+
+# Aim 2
+- Among the same cohort, compare hazard ratios for any obesity (classes 1–3 combined) versus healthy weight across major infection categories (skin/soft tissue, respiratory/pneumonia, urinary tract, gastrointestinal, bacterial sepsis/bloodstream, and viral) to test whether children show the same broad, pathogen-spectrum susceptibility pattern observed in adults. 
+
+## Base model:
+- Age and sex-adjusted Cox proportional hazards regression for time from index BMI assessment to **specific severe infection**, censoring at the earliest of outcome:
+    - time of last visit
+    - end of study period 12/31/2025
+    - death
+    - first type-specific severe infection (ED to inpatient or hospitalization visit)
+- Base model is age- and sex- adjusted:
+    - Obesity class 1-3
+    - Obesity (class 1-3 combined)
+
+### Base model: Obesity class 1-3
+![Association between BMI category and risk of severe infectious diseases by infection types, adjusted for age and sex](../results/figures/sev_by_infections_base_model_cox_forest_plot_all_covars.png)
+
+![Association between **Obesity Class 1-3** and risk of severe infectious diseases by infection types, adjusted for age and sex (Same as above but only shows 3 obesity classes)](../results/figures/sev_by_infections_base_model_cox_forest_plot_only_3_obesity_classes.png)
+
+### Base model: Obesity combined
+![Association between BMI category and risk of severe infectious diseases by infection types, adjusted for age and sex](../results/figures/sev_by_infections_base_model_cox_forest_plot_all_covars_obesity_combined.png)
+
+![Association between **Obesity** and risk of severe infectious diseases by infection types, adjusted for age and sex (Same as above but only shows 3 obesity classes)](../results/figures/sev_by_infections_base_model_cox_forest_plot_only_obesity_combined.png)
+
+
+## Full model:
+- Age and sex-adjusted Cox proportional hazards regression for time from index BMI assessment to **specific severe infection**, censoring at the earliest of outcome:
+    - time of last visit
+    - end of study period 12/31/2025
+    - death
+    - first type-specific severe infection (ED to inpatient or hospitalization visit)
+- Multivariate models adjusted for all covariates listed in the DAP:
+    - Obesity class 1-3
+    - Obesity (class 1-3 combined)
+
+### Full model: Obesity class 1-3
+![Association between BMI category and risk of severe infectious diseases by infection types, **full model**](../results/figures/sev_by_infections_full_model_cox_forest_plot_all_covars.png)
+
+![Association between **Obesity Class 1-3** and risk of severe infectious diseases by infection types, **full model**, (Same as above but only shows 3 obesity classes)](../results/figures/sev_by_infections_full_model_cox_forest_plot_only_3_obesity_classes.png)
+
+### Full model: Obesity combined
+![Association between BMI category and risk of severe infectious diseases by infection types, **full model**](../results/figures/sev_by_infections_full_model_cox_forest_plot_all_covars_obesity_combined.png)
+
+![Association between **Obesity** and risk of severe infectious diseases by infection types, **full model**, (Same as above but only shows 3 obesity classes)](../results/figures/sev_by_infections_full_model_cox_forest_plot_only_obesity_combined.png)
+
+# Aim 3
+- Estimate the population attributable fraction and number of incident serious pediatric infections attributable to excess BMI (overweight and obesity combined) in the United States, applying national pediatric BMI prevalence estimates and stratified by calendar period (pre-pandemic, 2014–19; pandemic, 2020–21; post-pandemic, 2022–25) to test whether the attributable burden shifted across the pandemic.
+
+- To estimate the incident serious pediatric infection burden attributable to excess BMI (overweight and obesity combined), we calculated the population attributable fraction (PAF) using the generalized formula for a polytomous exposure with two non-reference categories: 
+
+$$
+PAF = \frac{P_{overweight}(HR_{overweight}-1) + P_{obesity}(HR_{obesity}-1)}{1 + P_{overweight}(HR_{overweight}-1) + P_{obesity}(HR_{obesity}-1)}
+$$ {#eq-paf}
+
+where $P_{overweight}$ and $P_{obesity}$ represent the national prevalence of overweight and obesity, respectively, and $HR_{overweight}$ and $HR_{obesity}$ represent the corresponding adjusted HR for overweight and obesity relative to healthy weight of the same time period. 
+
+- **Data sources:** Adjusted hazard ratios for overweight and obesity, along with their 95% confidence intervals, were obtained from period-stratified Cox proportional hazards models for the **full model** fit aggregating over 3 obesity classes (model from section 6.3) for **all infections** stratified by 2017-2018 and Aug-2021 to Aug-2023 time period. Pediatric national BMI prevalence estimates and their standard errors for patients aged 2-19 years of age were obtained from [NHANES](https://www.ncbi.nlm.nih.gov/books/NBK621187/). The reason PAF was calculated for the 2017-2018 and Aug-2021 and Aug-2023 is because they are the two overlapping time period of our study and NHANES data. 
+
+- To better match with the work by Nyberg et al, we used Monte Carlo simulation with 1,000 iterations to simulate the PAF distribution. In each iteration:
+    - Hazard ratios for overweight and obesity were independently sampled from a log-normal distribution, with the log-mean and log-standard error derived from each point estimate and its reported 95% confidence interval (assuming that the log-hazard ratio is approximately normally distributed). 
+    - Prevalence estimates for overweight and combined obesity were independently sampled from a Beta distribution, with shape parameters obtained via moment-matching to each estimate's reported mean and standard error. The Beta distribution was chosen over a normal approximation to constrain simulated prevalence values to the valid [0, 1] range.
+    - The PAF was computed for each of the 1,000 simulated draws using the formula above and the associated 95% CI (derived from the 2.5th and 97.5th percentiles of the same distribution) was reported. 
+
+- The above calculations were based on the following important assumptions: 
+    - **The PAF interpretation assumes a causual relationship between obesity and incident serious infection, such that removing excess BMI from the population would reduce infection incidence by the estimated fraction.**
+    - No unmeasured confounding within the hazard ratio estimates. 
+    - Generalizability of national prevalence estimates to our study cohort. 
+    - Comparable exposure definitions between NHANES dataset and our study definitions. The definitions for overweight and obesity align quite well between the 2 datasets. The only difference if NHANES include patients between 2-19 yrs of age while our study cohort has patients between 2-18 yrs of age. 
+    - Hazard ratios were assumed to be constant within each calendar period, any within-period heterogeneity would not be captured by this stratification.
+
+```{r paf}
+source(file.path(base_dir, "code", "driver_Aim3.R"))
+
+paf_by_period %>%
+    select(period, hr_obesity, hr_overweight, p_overweight, p_obesity_combined) %>%
+    prettify_kable()
+
+sim_sum <- sim_results %>%
+    group_by(period) %>%
+    summarise(
+        PAF_mean    = round(mean(PAF)*100, 3),
+        PAF_lower95 = round(quantile(PAF, 0.025)*100, 3),
+        PAF_upper95 = round(quantile(PAF, 0.975)*100, 3)
+    ) %>% ungroup()
+
+sim_sum %>% prettify_kable()
+
+paf_2017_2018 <- sim_sum %>% filter(period == "2017-2018") %>% select(PAF_mean) %>% pull()
+paf_2021_2023 <- sim_sum %>% filter(period == "2021-2023") %>% select(PAF_mean) %>% pull()
+```
+
+- Based on the point estimates alone, the attributable burden declined from `r paf_2017_2018`% pre-pandemic to `r paf_2021_2023`% post-pandemic period. <!-- However, given how wide each confident intervals are and how much they overlap this difference is not clearly distinguishable from random variation.--> The mean and 95% confidence interval for the paired-difference of PAF estimates between pre-pandemic and post-pandemic periods is `r round(mean(paf_diff$diff*100), 2)` 95%CI (`r round(quantile(paf_diff$diff, c(0.025, 0.975))*100, 2)`). 
+
+# Data Quality Checks
+## Capture of infectious infection 
+
+
+### All infectious infection dx by institution
+- We want to check if we have good capture of infectious disease diagnosis codes across institutions and years for the study period. 
+
+- This table shows **all infectious infection dx** captured from the above cohort after the BMI index date, which means this table is **not** limited to just ED/inpatient visits. 
+
+
+```{r infection_dx_by_site}
+infection_dx_tbl <- results_tbl("all_infection") %>% 
+    distinct(person_id, condition_start_date) %>%
+    inner_join(results_tbl("final_cohort") %>%
+                select(person_id, index_date, site), by = "person_id") %>%
+    filter(date_diff('day', index_date, condition_start_date) >0) %>% 
+    mutate(year = year(as.Date(condition_start_date))) %>%
+    group_by(site, year) %>%
+    summarise(n_dx = n()) %>% collect() %>% ungroup() %>%
+    arrange(year) %>%
+    filter(year>=2016, year<=2025) %>%
+    group_by(site) %>%
+    mutate(total = sum(n_dx)) %>% ungroup()
+
+infection_dx_tbl %>%
+    pivot_wider(names_from = "year", values_from = "n_dx") %>%
+    prettify_kable()
+```
+
+
+### All infectious infection dx by infection type
+- Similar to 6.1, we want to check if we have good capture of infectious disease diagnosis codes for different types of infections across institutions. 
+- This table shows **all infectious infection dx** captured from the above cohort after the BMI index date, which means this table is **not** limited to just ED/inpatient visits. 
+
+```{r infection_dx_by_type}
+infection_dx_type_tbl <- results_tbl("all_infection") %>% 
+    distinct(person_id, condition_start_date, type) %>%
+    inner_join(results_tbl("final_cohort") %>%
+                select(person_id, index_date, site), by = "person_id") %>%
+    filter(date_diff('day', index_date, condition_start_date) >0) %>% 
+    mutate(year = year(as.Date(condition_start_date))) %>%
+    filter(year>=2016, year<=2025) %>%
+    group_by(site, type) %>%
+    summarise(n_dx = n()) %>% collect() %>% ungroup() %>%
+    group_by(site) %>%
+    mutate(total = sum(n_dx)) %>% ungroup() %>% collect()
+
+infection_dx_type_tbl %>%
+    pivot_wider(names_from = "type", values_from = "n_dx") %>%
+    prettify_kable()
+```
+
+## Capture of first severe infectious infection by institution 
+
+```{r first_severe_infection}
+# first infection that is a severe infection
+infection_dx_severe_first <- results_tbl("severe_infection") %>% 
+    inner_join(results_tbl("final_cohort") %>%
+                select(person_id, index_date), by = "person_id") %>%
+    mutate(infection_days = date_diff('day', index_date, infection_date)) %>%
+    mutate(year = year(as.Date(infection_date))) %>%
+    filter(infection_days > 0) %>% 
+    filter(year>=2016, year<=2025) %>%
+    # filter(infection_visit_type %in% c("ED", "Inpatient")) %>%
+    group_by(person_id) %>%
+    slice_min(infection_days, n =1, with_ties = FALSE) %>% ungroup() %>%
+    select(person_id, 
+            sev_infection_date = infection_date, 
+            index_date, 
+            site, 
+            sev_infection_visit_type = infection_visit_type, 
+            sev_infection_days = infection_days,
+            severe_infection)
+
+infection_dx_severe_first %>% 
+    group_by(site) %>%
+    summarise(n_ed_to_inpatient = sum(as.integer(sev_infection_visit_type %in% c("ED to Inpatient",  "Emergency Department Visit (ED)"))), 
+              n_inpatient = sum(as.integer(sev_infection_visit_type == "Inpatient")), 
+              n_severe_infection = sum(as.integer(severe_infection))) %>%
+    ungroup() %>%
+    prettify_kable()
+
+```
+

@@ -1,0 +1,53 @@
+concept_id,concept_name,concept_code,vocabulary_id
+42690431,Pretransplant evaluation of heart recipient,1076421000000108,SNOMED
+42690432,Pretransplant evaluation of heart and lung recipient,1076431000000105,SNOMED
+4105593,Transplantation of heart valve,29507009,SNOMED
+4137127,Transplantation of heart,32413006,SNOMED
+4138959,Heart-lung transplant with recipient cardiectomy-pneumonectomy,32477003,SNOMED
+4228489,Autotransplantation of heart,405768001,SNOMED
+4187247,Heart transplant with recipient cardiectomy,47058000,SNOMED
+3519979,Revision of transplantation of heart NEC,586331000000109,SNOMED
+3519980,Transplantation of heart and lung NOS,586341000000100,SNOMED
+3534258,Other transplantation of heart,586351000000102,SNOMED
+3582966,Other specified other transplantation of heart,595991000000104,SNOMED
+3582967,Other transplantation of heart NOS,596001000000100,SNOMED
+709839,"Cardiology (heart transplant), mRNA gene expression profiling by microarray of 1283 genes, transplant biopsy tissue, allograft rejection and injury algorithm reported as a probability score",0087U,CPT4
+725039,Removal of a total replacement heart system (artificial heart) for heart transplantation (List separately in addition to code for primary procedure),33929,CPT4
+2107477,"Backbench standard preparation of cadaver donor heart/lung allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare aorta, superior vena cava, inferior vena cava, and trachea for implantation",33933,CPT4
+2107478,Heart-lung transplant with recipient cardiectomy-pneumonectomy,33935,CPT4
+2107480,"Backbench standard preparation of cadaver donor heart allograft prior to transplantation, including dissection of allograft from surrounding soft tissues to prepare aorta, superior vena cava, inferior vena cava, pulmonary artery, and left atrium for impla",33944,CPT4
+2107481,"Heart transplant, with or without recipient cardiectomy",33945,CPT4
+801201,"Blinded procedure for new york heart association (nyha) class ii or iii heart failure, or canadian cardiovascular society (ccs) class iii or iv chronic refractory angina; transcatheter intramyocardial transplantation of autologous bone marrow cells (e....",C9782,HCPCS
+40313516,Heart transplant,149204008,SNOMED
+40432756,Heart and heart-lung transplant,232971009,SNOMED
+4336751,Allotransplant of heart,232973007,SNOMED
+4337309,Orthotopic allotransplant of heart,232974001,SNOMED
+42872823,Revision of transplantation of heart,450816007,SNOMED
+3533169,Other specified transplantation of heart and lung,568721000000106,SNOMED
+3544566,Revision of transplantation of heart,789551000000104,SNOMED
+4228818,Anesthesia for heart/lung transplant,8835008,SNOMED
+2727297,"Heart and Great Vessels, Transplantation",02Y,ICD10PCS
+2848965,Medical and Surgical @ Heart and Great Vessels @ Transplantation @ Heart,02YA,ICD10PCS
+2836500,Medical and Surgical @ Heart and Great Vessels @ Transplantation @ Heart @ Open,02YA0,ICD10PCS
+2823326,Medical and Surgical @ Heart and Great Vessels @ Transplantation @ Heart @ Open @ No Device,02YA0Z,ICD10PCS
+2727298,"Transplantation of Heart, Allogeneic, Open Approach",02YA0Z0,ICD10PCS
+2727299,"Transplantation of Heart, Syngeneic, Open Approach",02YA0Z1,ICD10PCS
+2727300,"Transplantation of Heart, Zooplastic, Open Approach",02YA0Z2,ICD10PCS
+2001376,Combined heart-lung transplantation,33.6,ICD9Proc
+2001556,Heart transplantation,37.51,ICD9Proc
+4017743,Allotransplant of heart and lung,174802006,SNOMED
+4017744,Revision of transplantation of heart and lung,174803001,SNOMED
+4018422,Other specified transplantation of heart and lung,174804007,SNOMED
+4020367,Transplantation of heart and lung NOS,174805008,SNOMED
+4020368,Other transplantation of heart,174806009,SNOMED
+4020369,Allotransplantation of heart NEC,174807000,SNOMED
+4020370,Xenotransplant of heart,174808005,SNOMED
+4019926,Heterotopic allotransplant of heart,174809002,SNOMED
+4019928,Revision of transplantation of heart NEC,174811006,SNOMED
+4017745,Other specified other transplantation of heart,174812004,SNOMED
+4018423,Other transplantation of heart NOS,174813009,SNOMED
+4203426,Transluminal right ventricular biopsy after heart transplant,308683001,SNOMED
+3532789,Allotransplantation of heart NEC,562851000000107,SNOMED
+4314418,Anesthesia for heart transplant,87084007,SNOMED
+2100876,Anesthesia for heart transplant or heart/lung transplant,00580,CPT4
+45887679,Heart/Lung Transplantation Procedures,1006332,CPT4

@@ -1,0 +1,157 @@
+"concept_code","concept_name","vocabulary_id","pcornet_vocabulary_id","concept_id"
+"E10","Type 1 diabetes mellitus","ICD10CM","10",1567940
+"E10","Type 1 diabetes mellitus","ICD10CM","10",1567940
+"E10.640","Type 1 diabetes mellitus with hypoglycemia without coma","ICD10CM","10",35206877
+"E10.36","Type 1 diabetes mellitus with diabetic cataract","ICD10CM","10",45552382
+"E10.1","Type 1 diabetes mellitus with ketoacidosis","ICD10CM","10",1567941
+"E10.1","Type 1 diabetes mellitus, With ketoacidosis","ICD10CM","10",1567941
+"E10.10","Type 1 diabetes mellitus with ketoacidosis without coma","ICD10CM","10",45600636
+"E10.11","Type 1 diabetes mellitus with ketoacidosis with coma","ICD10CM","10",45557110
+"E10.2","Type 1 diabetes mellitus with kidney complications","ICD10CM","10",1567942
+"E10.2","Type 1 diabetes mellitus, With renal complications","ICD10CM","10",1567942
+"E10.21","Type 1 diabetes mellitus with diabetic nephropathy","ICD10CM","10",45552379
+"E10.22","Type 1 diabetes mellitus with diabetic chronic kidney disease","ICD10CM","10",45547621
+"E10.29","Type 1 diabetes mellitus with other diabetic kidney complication","ICD10CM","10",45600637
+"E10.3","Type 1 diabetes mellitus with ophthalmic complications","ICD10CM","10",1567943
+"E10.3","Type 1 diabetes mellitus, With ophthalmic complications","ICD10CM","10",1567943
+"E10.31","Type 1 diabetes mellitus with unspecified diabetic retinopathy","ICD10CM","10",1567944
+"E10.311","Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema","ICD10CM","10",45552381
+"E10.3212","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye","ICD10CM","10",37200142
+"E10.329","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema","ICD10CM","10",45591026
+"E10.3291","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye","ICD10CM","10",37200145
+"E10.3292","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye","ICD10CM","10",37200146
+"E10.3293","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral","ICD10CM","10",37200147
+"E10.3299","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye","ICD10CM","10",37200148
+"E10.33","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy","ICD10CM","10",1567946
+"E10.331","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema","ICD10CM","10",45561947
+"E10.3311","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye","ICD10CM","10",37200149
+"E10.3312","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye","ICD10CM","10",37200150
+"E10.3313","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral","ICD10CM","10",37200151
+"E10.339","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema","ICD10CM","10",45605397
+"E10.3391","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye","ICD10CM","10",37200153
+"E10.3392","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye","ICD10CM","10",37200154
+"E10.3393","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral","ICD10CM","10",37200155
+"E10.3399","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye","ICD10CM","10",37200156
+"E10.3413","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral","ICD10CM","10",37200159
+"E10.3419","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye","ICD10CM","10",37200160
+"E10.35","Type 1 diabetes mellitus with proliferative diabetic retinopathy","ICD10CM","10",1567948
+"E10.351","Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema","ICD10CM","10",45576437
+"E10.3511","Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye","ICD10CM","10",37200165
+"E10.3512","Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye","ICD10CM","10",37200166
+"E10.3513","Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral","ICD10CM","10",37200167
+"E10.3519","Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye","ICD10CM","10",37200168
+"E10.352","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula","ICD10CM","10",37200169
+"E10.3523","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral","ICD10CM","10",37200172
+"E10.3529","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye","ICD10CM","10",37200173
+"E10.353","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula","ICD10CM","10",37200174
+"E10.3531","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye","ICD10CM","10",37200175
+"E10.3532","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye","ICD10CM","10",37200176
+"E10.3533","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral","ICD10CM","10",37200177
+"E10.3539","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye","ICD10CM","10",37200178
+"E10.354","Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment","ICD10CM","10",37200179
+"E10.3541","Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye","ICD10CM","10",37200180
+"E10.43","Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy","ICD10CM","10",45533017
+"E10.44","Type 1 diabetes mellitus with diabetic amyotrophy","ICD10CM","10",45561948
+"E10.49","Type 1 diabetes mellitus with other diabetic neurological complication","ICD10CM","10",45586138
+"E10.5","Type 1 diabetes mellitus with circulatory complications","ICD10CM","10",1567950
+"E10.5","Type 1 diabetes mellitus, With peripheral circulatory complications","ICD10CM","10",1567950
+"E10.51","Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene","ICD10CM","10",45547622
+"E10.52","Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene","ICD10CM","10",45542737
+"E10.59","Type 1 diabetes mellitus with other circulatory complications","ICD10CM","10",45581349
+"E10.6","Type 1 diabetes mellitus with other specified complications","ICD10CM","10",1567951
+"E10.6","Type 1 diabetes mellitus, With other specified complications","ICD10CM","10",1567951
+"E10.628","Type 1 diabetes mellitus with other skin complications","ICD10CM","10",45566729
+"E10.63","Type 1 diabetes mellitus with oral complications","ICD10CM","10",1567954
+"E10.630","Type 1 diabetes mellitus with periodontal disease","ICD10CM","10",45557111
+"E10.638","Type 1 diabetes mellitus with other oral complications","ICD10CM","10",45547623
+"E10.64","Type 1 diabetes mellitus with hypoglycemia","ICD10CM","10",1567955
+"E10.641","Type 1 diabetes mellitus with hypoglycemia with coma","ICD10CM","10",45552383
+"E10.649","Type 1 diabetes mellitus with hypoglycemia without coma","ICD10CM","10",45600640
+"E10.65","Type 1 diabetes mellitus with hyperglycemia","ICD10CM","10",45533018
+"E10.69","Type 1 diabetes mellitus with other specified complication","ICD10CM","10",45547624
+"E10.8","Type 1 diabetes mellitus with unspecified complications","ICD10CM","10",35206878
+"E10.8","Type 1 diabetes mellitus, With unspecified complications","ICD10CM","10",35206878
+"E10.9","Type 1 diabetes mellitus without complications","ICD10CM","10",35206879
+"E10.9","Type 1 diabetes mellitus, Without complications","ICD10CM","10",35206879
+"E10.3319","Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye","ICD10CM","10",37200152
+"E10.34","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy","ICD10CM","10",1567947
+"E10.3542","Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye","ICD10CM","10",37200181
+"E10.3543","Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral","ICD10CM","10",37200182
+"E10.3549","Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye","ICD10CM","10",37200183
+"E10.355","Type 1 diabetes mellitus with stable proliferative diabetic retinopathy","ICD10CM","10",37200184
+"E10.3551","Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye","ICD10CM","10",37200185
+"E10.3552","Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye","ICD10CM","10",37200186
+"E10.3553","Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral","ICD10CM","10",37200187
+"E10.3559","Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye","ICD10CM","10",37200188
+"E10.359","Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema","ICD10CM","10",45571654
+"E10.3591","Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye","ICD10CM","10",37200189
+"E10.3592","Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye","ICD10CM","10",37200190
+"E10.3593","Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral","ICD10CM","10",37200191
+"E10.3599","Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye","ICD10CM","10",37200192
+"E10.41","Type 1 diabetes mellitus with diabetic mononeuropathy","ICD10CM","10",45576439
+"E10.3213","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral","ICD10CM","10",37200143
+"E10.3219","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye","ICD10CM","10",37200144
+"E10.341","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema","ICD10CM","10",45595794
+"E10.3411","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye","ICD10CM","10",37200157
+"E10.3412","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye","ICD10CM","10",37200158
+"E10.3522","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye","ICD10CM","10",37200171
+"E10.42","Type 1 diabetes mellitus with diabetic polyneuropathy","ICD10CM","10",45595795
+"E10.319","Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema","ICD10CM","10",45542736
+"E10.32","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy","ICD10CM","10",1567945
+"E10.321","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema","ICD10CM","10",45595793
+"E10.3211","Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye","ICD10CM","10",37200141
+"E10.349","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema","ICD10CM","10",45537958
+"E10.3491","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye","ICD10CM","10",37200161
+"E10.3492","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye","ICD10CM","10",37200162
+"E10.3493","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral","ICD10CM","10",37200163
+"E10.3499","Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye","ICD10CM","10",37200164
+"E10.3521","Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye","ICD10CM","10",37200170
+"E10.37","Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment","ICD10CM","10",37200193
+"E10.37X1","Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye","ICD10CM","10",37200194
+"E10.37X2","Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye","ICD10CM","10",37200195
+"E10.37X3","Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral","ICD10CM","10",37200196
+"E10.37X9","Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye","ICD10CM","10",37200197
+"E10.39","Type 1 diabetes mellitus with other diabetic ophthalmic complication","ICD10CM","10",45576438
+"E10.4","Type 1 diabetes mellitus with neurological complications","ICD10CM","10",1567949
+"E10.4","Type 1 diabetes mellitus, With neurological complications","ICD10CM","10",1567949
+"E10.40","Type 1 diabetes mellitus with diabetic neuropathy, unspecified","ICD10CM","10",45600638
+"E10.61","Type 1 diabetes mellitus with diabetic arthropathy","ICD10CM","10",1567952
+"E10.610","Type 1 diabetes mellitus with diabetic neuropathic arthropathy","ICD10CM","10",45576440
+"E10.618","Type 1 diabetes mellitus with other diabetic arthropathy","ICD10CM","10",45537960
+"E10.62","Type 1 diabetes mellitus with skin complications","ICD10CM","10",1567953
+"E10.620","Type 1 diabetes mellitus with diabetic dermatitis","ICD10CM","10",45600639
+"E10.621","Type 1 diabetes mellitus with foot ulcer","ICD10CM","10",45605398
+"E10.622","Type 1 diabetes mellitus with other skin ulcer","ICD10CM","10",45581350
+"250.11","Diabetes with ketoacidosis, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44824071
+"250.71","Diabetes with peripheral circulatory disorders, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44825264
+"250.83","Diabetes with other specified manifestations, type I [juvenile type], uncontrolled","ICD9CM","09",44833368
+"250.23","Diabetes with hyperosmolarity, type I [juvenile type], uncontrolled","ICD9CM","09",44832191
+"250.73","Diabetes with peripheral circulatory disorders, type I [juvenile type], uncontrolled","ICD9CM","09",44819502
+"250.43","Diabetes with renal manifestations, type I [juvenile type], uncontrolled","ICD9CM","09",44834549
+"250.81","Diabetes with other specified manifestations, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44836918
+"250.01","Diabetes mellitus without mention of complication, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44820682
+"250.21","Diabetes with hyperosmolarity, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44832190
+"250.91","Diabetes with unspecified complication, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44829881
+"250.53","Diabetes with ophthalmic manifestations, type I [juvenile type], uncontrolled","ICD9CM","09",44820684
+"250.33","Diabetes with other coma, type I [juvenile type], uncontrolled","ICD9CM","09",44820683
+"250.51","Diabetes with ophthalmic manifestations, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44822936
+"250.03","Diabetes mellitus without mention of complication, type I [juvenile type], uncontrolled","ICD9CM","09",44821787
+"250.61","Diabetes with neurological manifestations, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44831046
+"250.93","Diabetes with unspecified complication, type I [juvenile type], uncontrolled","ICD9CM","09",44819504
+"250.31","Diabetes with other coma, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44832192
+"250.13","Diabetes with ketoacidosis, type I [juvenile type], uncontrolled","ICD9CM","09",44822934
+"250.41","Diabetes with renal manifestations, type I [juvenile type], not stated as uncontrolled","ICD9CM","09",44822935
+"250.63","Diabetes with neurological manifestations, type I [juvenile type], uncontrolled","ICD9CM","09",44819501
+"46635009","Type 1 diabetes mellitus","SNOMED","SM",201254
+"190368000","Type 1 diabetes mellitus with ulcer","SNOMED","SM",4099214
+"190372001","Type 1 diabetes mellitus maturity onset","SNOMED","SM",4099215
+"199229001","Pre-existing type 1 diabetes mellitus","SNOMED","SM",4063042
+"23045005","Insulin dependent diabetes mellitus type 1A","SNOMED","SM",4047906
+"28032008","Insulin dependent diabetes mellitus type 1B","SNOMED","SM",4102018
+"31321000119102","Diabetes mellitus type 1 without retinopathy","SNOMED","SM",45757674
+"313435000","Type 1 diabetes mellitus without complication","SNOMED","SM",443412
+"368521000119107","Disorder of nerve co-occurrent and due to type 1 diabetes mellitus","SNOMED","SM",42535539
+"609562003","Maturity onset diabetes of the young, type 1","SNOMED","SM",43531006
+"609577006","Maturity-onset diabetes of the young, type 10","SNOMED","SM",43531017
+"609578001","Maturity-onset diabetes of the young, type 11","SNOMED","SM",43531018
+"703137001","Type I diabetes mellitus in remission","SNOMED","SM",45766051
