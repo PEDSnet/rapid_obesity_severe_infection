@@ -33,7 +33,7 @@ cox_ph_fit <- function(cox_fit_data,
                                                     p_val_num <= 0.01~ paste0(round(p_val_num, 5), "*"), 
                                                     p_val_num <= 0.05~ paste0(round(p_val_num, 5), "*"), 
                                                     TRUE ~ as.character(round(p_val_num, 5)))) %>%
-                            mutate(HR = (round(HR, 2))) %>%
+                            mutate(HR = (round(HR, 4))) %>%
                             mutate(covariate = rownames(.), .before = "HR") 
 
     # Remove the row names
@@ -246,6 +246,38 @@ rename_covariates <- function(tbl){
                                     covariate == "Obesity class 1" & extra_var == "All" ~ 75,
                                     covariate == "Obesity class 2" & extra_var == "All" ~ 76,
                                     covariate == "Obesity class 3" & extra_var == "All" ~ 77,
+                                    
+                                    covariate == "All excl. insurance and ADI" ~ 78,
+                                    covariate == "Obesity" & extra_var == "All excl. insurance and ADI" ~ 81,
+                                    covariate == "Overweight" & extra_var == "All excl. insurance and ADI" ~ 80,
+                                    covariate == "Healthy weight (ref)" & extra_var == "All excl. insurance and ADI" ~ 79,
+                                    covariate == "Obesity class 1" & extra_var == "All excl. insurance and ADI" ~ 82,
+                                    covariate == "Obesity class 2" & extra_var == "All excl. insurance and ADI" ~ 83,
+                                    covariate == "Obesity class 3" & extra_var == "All excl. insurance and ADI" ~ 84,
+
+                                    covariate == "All excl. insurance" ~ 85,
+                                    covariate == "Obesity" & extra_var == "All excl. insurance" ~ 88,
+                                    covariate == "Overweight" & extra_var == "All excl. insurance" ~ 87,
+                                    covariate == "Healthy weight (ref)" & extra_var == "All excl. insurance" ~ 86,
+                                    covariate == "Obesity class 1" & extra_var == "All excl. insurance" ~ 89,
+                                    covariate == "Obesity class 2" & extra_var == "All excl. insurance" ~ 90,
+                                    covariate == "Obesity class 3" & extra_var == "All excl. insurance" ~ 91,
+
+                                    covariate == "All excl. ADI" ~ 92,
+                                    covariate == "Obesity" & extra_var == "All excl. ADI" ~ 95,
+                                    covariate == "Overweight" & extra_var == "All excl. ADI" ~ 94,
+                                    covariate == "Healthy weight (ref)" & extra_var == "All excl. ADI" ~ 93,
+                                    covariate == "Obesity class 1" & extra_var == "All excl. ADI" ~ 96,
+                                    covariate == "Obesity class 2" & extra_var == "All excl. ADI"~ 97,
+                                    covariate == "Obesity class 3" & extra_var == "All excl. ADI" ~ 98,
+
+                                    covariate == "Not-adjusted" ~ 99,
+                                    covariate == "Obesity" & extra_var == "Not-adjusted" ~ 102,
+                                    covariate == "Overweight" & extra_var == "Not-adjusted" ~ 101,
+                                    covariate == "Healthy weight (ref)" & extra_var =="Not-adjusted" ~ 100,
+                                    covariate == "Obesity class 1" & extra_var == "Not-adjusted" ~ 103,
+                                    covariate == "Obesity class 2" & extra_var == "Not-adjusted" ~ 104,
+                                    covariate == "Obesity class 3" & extra_var == "Not-adjusted" ~ 105,
                                     
                                     covariate == "Skin and soft tissue infections" ~ 1,
                                     covariate == "Obesity" & extra_var == "sev_skin" ~ 4,

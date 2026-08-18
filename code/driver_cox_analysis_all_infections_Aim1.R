@@ -135,7 +135,7 @@ obesity_2_rows    <- which(cox_plot_df$covariate == "Obesity class 2")
 obesity_3_rows    <- which(cox_plot_df$covariate == "Obesity class 3")
 
 png(
-    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot.png"),
+    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot_extra_analysis.png"),
     width = 10,      # inches
     height = 15,       # inches
     units = "in",
@@ -171,6 +171,67 @@ cox_plot_df %>%
 
 dev.off()
 
+## extra analysis to figure out which covariates are driving the effect of obesity on severe infection
+# add one more model: all covars except insurance and adi_quintiles
+# all covariates model
+cox_results_all <- cox_ph_fit(cox_fit_data = surv_data_local,
+                    covariates = all_covars,
+                    outcome_var = "sev_infection_censored_flag", 
+                    time_var = "sev_infection_days_censored",
+                    extra_var = "All Above") 
+
+cox_results_all_excl_insurance_adi <- cox_ph_fit(cox_fit_data = surv_data_local,
+                    covariates = all_covars[!all_covars %in% c("insurance_type", "adi_quintiles")],
+                    outcome_var = "sev_infection_censored_flag", 
+                    time_var = "sev_infection_days_censored",
+                    extra_var = "All excl. insurance and ADI") 
+
+# add one more model: all covars except insurance 
+cox_results_all_excl_insurance <- cox_ph_fit(cox_fit_data = surv_data_local,
+                    covariates = all_covars[!all_covars %in% c("insurance_type")],
+                    outcome_var = "sev_infection_censored_flag", 
+                    time_var = "sev_infection_days_censored",
+                    extra_var = "All excl. insurance") 
+
+# add one more model: all covars except insurance and adi_quintiles
+cox_results_all_excl_adi <- cox_ph_fit(cox_fit_data = surv_data_local,
+                    covariates = all_covars[!all_covars %in% c("adi_quintiles")],
+                    outcome_var = "sev_infection_censored_flag", 
+                    time_var = "sev_infection_days_censored",
+                    extra_var = "All excl. ADI") 
+
+# Non-adjusted model
+cox_results_none <- cox_ph_fit(cox_fit_data = surv_data_local,
+                    covariates = c("bmi_category"),
+                    outcome_var = "sev_infection_censored_flag", 
+                    time_var = "sev_infection_days_censored",
+                    extra_var = "Not-adjusted") 
+
+cox_plot_df <- cox_results_all %>%
+                    mutate(extra_var = "All") %>%
+                    rbind.data.frame(cox_results_all_excl_insurance_adi %>% 
+                                    mutate(extra_var = "All excl. insurance and ADI")) %>%
+                    rbind.data.frame(cox_results_all_excl_insurance %>%
+                                    mutate(extra_var = "All excl. insurance")) %>%
+                    rbind.data.frame(cox_results_all_excl_adi %>% 
+                                    mutate(extra_var = "All excl. ADI")) %>%
+                    rbind.data.frame(cox_results_none %>% 
+                                    mutate(extra_var = "Not-adjusted")) %>%
+                    filter(covariate %in% c("All Above", "All excl. insurance and ADI", "All excl. insurance", "All excl. ADI", "Not-adjusted", 
+                                        "Obesity class 1", "Obesity class 2", "Obesity class 3", 
+                                        "Overweight", "Healthy weight (ref)")) %>%
+                    rename_covariates() %>%
+                    arrange(covar_levels) %>%
+                    mutate(plot_color = case_when(covariate == "Healthy weight (ref)" ~ bmi_colors[1], 
+                                                covariate == "Overweight"           ~ bmi_colors[2], 
+                                                covariate == "Obesity"              ~ bmi_colors[3], 
+                                                covariate == "Obesity class 1"              ~ bmi_colors[3], 
+                                                covariate == "Obesity class 2"              ~ bmi_colors[4], 
+                                                covariate == "Obesity class 3"              ~ bmi_colors[5], 
+                                                TRUE ~ "darkblue"))
+cox_plot_df %>%
+    arrange(covar_levels) %>%
+    write.csv(file.path(base_dir, "results", "cox_results_all_infections_extra_analysis.csv"), row.names = FALSE)
 
 #############################################################################################
 ################ Cox Analysis and Plot OBESITY combibned ###################################

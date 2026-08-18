@@ -440,4 +440,3 @@ cohort_final_5 %>%
     # group_by(bmi_category) %>%
     # summarise(n())
     output_tbl("analytics_dataset")
-

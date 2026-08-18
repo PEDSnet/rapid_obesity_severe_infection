@@ -22,11 +22,12 @@ n_sims <- 1000
 ######################################################################
 ## Step 2: Fit period-stratified Cox models to get period-specific HRs
 
-all_covars <- c("age_at_index", "gender_concept_name", "race_eth", 
-                    "insurance_type", "adi_quintiles", "acg_quantile", 
-                    "index_period", "site", 
-                    "asthma_flag", "diabetes_flag", "eczema_flag", 
-                    "bmi_category")
+# all_covars <- c("age_at_index", "gender_concept_name", "race_eth", 
+#                     "insurance_type", "adi_quintiles", "acg_quantile", 
+#                     "index_period", 
+#                     "site", 
+#                     "asthma_flag", "diabetes_flag", "eczema_flag", 
+#                     "bmi_category")
 
 options(rpresto.max.rows = 5000000)  # or Inf to remove the limit entirely
 
@@ -80,6 +81,7 @@ hr_df <- cox_plot_df %>%
                                  covariate == "Obesity"              ~ "obesity")) %>%
     tidyr::pivot_wider(names_from = covariate, values_from = c("hr", "lower", "upper")) %>%
     rename(period = extra_var)
+
 ######################################################################
 ## Step 3: Compute PAF per period
 
@@ -95,7 +97,7 @@ compute_paf_by_period <- function(cohort_tbl,
 
     return(cohort_tbl)}
 
-paf_by_period <- hr_df %>%
+paf_by_period <- as.data.frame(hr_df) %>%
                     inner_join(us_obesity, by = c("period" = "survey_period")) %>%
                     compute_paf_by_period(., 
                                 prev_overweight = p_overweight, 

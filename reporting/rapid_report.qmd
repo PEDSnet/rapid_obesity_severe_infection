@@ -244,6 +244,11 @@ table1$continuous_formatted %>%
 ## Obesity class 1-3
 ![Association between BMI categories and risk of severe infectious diseases after multivariate adjustments](../results/figures/severe_infection_cox_forest_plot.png)
 
+### Extra analysis
+- Full model excluding ADI quintiles/insurance
+- Unadjusted model
+![Association between BMI categories and risk of severe infectious diseases full model](../results/figures/severe_infection_cox_forest_plot_extra_analysis.png)
+
 ## Obesity combined
 ![Association between BMI categories and risk of severe infectious diseases after multivariate adjustments](../results/figures/severe_infection_cox_forest_plot_obesity_combined.png)
 
@@ -291,6 +296,25 @@ table1$continuous_formatted %>%
 
 ![Association between **Obesity** and risk of severe infectious diseases by infection types, **full model**, (Same as above but only shows 3 obesity classes)](../results/figures/sev_by_infections_full_model_cox_forest_plot_only_obesity_combined.png)
 
+## Most common infections among patients classified as "Other infections"
+```{r other_infections}
+results_tbl("survival_dataset") %>% 
+    filter(sev_other_infections_censored_flag == 1) %>%
+    select(person_id, index_date, sev_infection_date) %>% #n = 58980
+    inner_join(results_tbl("all_infection"), by = c("person_id", "sev_infection_date" = "condition_start_date")) %>% 
+    filter(is.na(common_infectious_diseases)) %>%
+    filter(!sql("REGEXP_LIKE(bac_type, '(?i)Bacterial infections without sepsis')")) %>%
+    filter(sql("REGEXP_LIKE(viral_type, '(?i)NA')") | is.na(viral_type)) %>%
+    group_by(condition_source_concept_name) %>%
+    summarise(n = n()) %>% ungroup() %>% arrange(desc(n)) %>% 
+    collect() %>%
+    prettify_kable()
+
+results_tbl("survival_dataset") %>% count()
+    # filter(sev_infection_censored_event_type == "severe infection") %>%
+    summarise(n = sum(sev_infection_days_censored)/365.25)
+```
+
 # Aim 3
 - Estimate the population attributable fraction and number of incident serious pediatric infections attributable to excess BMI (overweight and obesity combined) in the United States, applying national pediatric BMI prevalence estimates and stratified by calendar period (pre-pandemic, 2014–19; pandemic, 2020–21; post-pandemic, 2022–25) to test whether the attributable burden shifted across the pandemic.
 
@@ -316,7 +340,44 @@ where $P_{overweight}$ and $P_{obesity}$ represent the national prevalence of ov
     - Comparable exposure definitions between NHANES dataset and our study definitions. The definitions for overweight and obesity align quite well between the 2 datasets. The only difference if NHANES include patients between 2-19 yrs of age while our study cohort has patients between 2-18 yrs of age. 
     - Hazard ratios were assumed to be constant within each calendar period, any within-period heterogeneity would not be captured by this stratification.
 
+## Full model including index_period as covariate
 ```{r paf}
+all_covars <- c("age_at_index", "gender_concept_name", "race_eth", 
+                    "insurance_type", "adi_quintiles", "acg_quantile", 
+                    "index_period", "site", 
+                    "asthma_flag", "diabetes_flag", "eczema_flag", 
+                    "bmi_category")
+
+source(file.path(base_dir, "code", "driver_Aim3.R"))
+
+paf_by_period %>%
+    select(period, hr_obesity, hr_overweight, p_overweight, p_obesity_combined) %>%
+    prettify_kable()
+
+sim_sum <- sim_results %>%
+    group_by(period) %>%
+    summarise(
+        PAF_mean    = round(mean(PAF)*100, 3),
+        PAF_lower95 = round(quantile(PAF, 0.025)*100, 3),
+        PAF_upper95 = round(quantile(PAF, 0.975)*100, 3)
+    ) %>% ungroup()
+
+sim_sum %>% prettify_kable()
+
+paf_2017_2018 <- sim_sum %>% filter(period == "2017-2018") %>% select(PAF_mean) %>% pull()
+paf_2021_2023 <- sim_sum %>% filter(period == "2021-2023") %>% select(PAF_mean) %>% pull()
+```
+
+- Based on the point estimates alone, the attributable burden declined from `r paf_2017_2018`% pre-pandemic to `r paf_2021_2023`% post-pandemic period. <!-- However, given how wide each confident intervals are and how much they overlap this difference is not clearly distinguishable from random variation.--> The mean and 95% confidence interval for the paired-difference of PAF estimates between pre-pandemic and post-pandemic periods is `r round(mean(paf_diff$diff*100), 2)` 95%CI (`r round(quantile(paf_diff$diff, c(0.025, 0.975))*100, 2)`). 
+
+## Full model **excluding** index_period as covariate
+```{r paf_excl_index_period}
+all_covars <- c("age_at_index", "gender_concept_name", "race_eth", 
+                    "insurance_type", "adi_quintiles", "acg_quantile", 
+                    "site", 
+                    "asthma_flag", "diabetes_flag", "eczema_flag", 
+                    "bmi_category")
+
 source(file.path(base_dir, "code", "driver_Aim3.R"))
 
 paf_by_period %>%
