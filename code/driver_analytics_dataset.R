@@ -440,3 +440,54 @@ cohort_final_5 %>%
     # group_by(bmi_category) %>%
     # summarise(n())
     output_tbl("analytics_dataset")
+
+
+# Check if a patient had a TB or HIV diagnosis before their CED
+# This calculation looks for the first incident infections, excluding infections outside study period
+hiv_tb_tbl <- results_tbl("all_infection") %>% 
+    # distinct(person_id, condition_start_date) %>%
+    inner_join(cohort_final%>%
+                select(person_id, index_date, site), by = "person_id") %>%
+    mutate(incident_infection_days = date_diff('day', index_date, condition_start_date)) %>%
+    # mutate(year = year(as.Date(condition_start_date))) %>%
+    filter(incident_infection_days <0) %>% 
+    filter(common_infectious_diseases %in% c("HIV", "Tuberculosis")) 
+    
+hiv_tb_tbl %>% distinct_ct()
+
+# which one has severe infections and a TB or HIV diagnosis before their CED
+hiv_tb_tbl %>%
+    distinct(person_id) %>%
+    inner_join(results_tbl("analytics_dataset"), by = "person_id") %>%
+    filter(sev_common_infectious_diseases %in% c("HIV", "Tuberculosis")) %>% distinct_ct()
+
+# check for patients with more than 1 kind of insurance
+insurance_type_1 <- results_tbl("bmi_outpatient_cat") %>%
+                        inner_join(cdm_tbl("visit_payer") %>%
+                                select(visit_occurrence_id, insurance_type =  plan_class, visit_payer_type_concept_id), by = "visit_occurrence_id") %>%
+                                select(person_id, bmi_z_measurement_id, bmi_date, site, visit_occurrence_id, insurance_type, visit_payer_type_concept_id) %>%
+                                compute_new()
+
+insurance_type_2 <- results_tbl("bmi_outpatient_cat") %>%
+                        inner_join(cdm_tbl("visit_payer") %>%
+                                select(visit_detail_id, insurance_type =  plan_class, visit_payer_type_concept_id), by = c("visit_occurrence_id" = "visit_detail_id")) %>%
+                        select(person_id, bmi_z_measurement_id, bmi_date, site, visit_occurrence_id, insurance_type, visit_payer_type_concept_id) %>%
+                        compute_new()
+
+insurance_tbl <- insurance_type_1 %>%
+    union(insurance_type_2) #%>%
+    # # filter(is.na(insurance_type)) # everybody should have a valid insurance type since this is a required field 
+    # distinct(person_id, visit_occurrence_id, .keep_all = TRUE) %>% # need to keep the bmi_z_measurement_id to link to bmi cat, select an arbitrary bmi for dates with more than 1 BMI
+    # output_tbl("bmi_outpatient_with_insurance")
+
+cohort_final_2 %>%
+    inner_join(insurance_tbl, by = c("person_id", "bmi_z_measurement_id", "visit_occurrence_id")) %>% #distinct(visit_payer_type_concept_id)
+    mutate(insurance_rank = case_when(visit_payer_type_concept_id == 31968 ~ 2, # primary insurance
+                                visit_payer_type_concept_id == 31969 ~ 1, # secondary insurance
+                                TRUE ~ 0)) %>%
+    group_by(person_id, visit_occurrence_id) %>%
+    slice_max(insurance_rank, n = 1, with_ties = FALSE) %>%
+    ungroup() %>%
+    group_by(visit_payer_type_concept_id) %>%
+    summarise(n = n()) %>% ungroup() %>% collect() %>%
+    mutate(pct = n/sum(n)*100 )

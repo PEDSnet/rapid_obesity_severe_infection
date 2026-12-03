@@ -134,13 +134,11 @@ obesity_1_rows    <- which(cox_plot_df$covariate == "Obesity class 1")
 obesity_2_rows    <- which(cox_plot_df$covariate == "Obesity class 2")
 obesity_3_rows    <- which(cox_plot_df$covariate == "Obesity class 3")
 
-png(
-    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot_extra_analysis.png"),
+library(svglite)
+svglite(
+    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot.svg"),
     width = 10,      # inches
-    height = 15,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
+    height = 15)       # inches
 
 cox_plot_df %>%
     forestplot(labeltext = c("covariate", "hr_ci", "n_n_cases"),
@@ -308,14 +306,11 @@ healthy_rows    <- which(cox_plot_df$covariate == "Healthy weight (ref)")
 overweight_rows <- which(cox_plot_df$covariate == "Overweight")
 obesity_rows    <- which(cox_plot_df$covariate == "Obesity")
 
-png(
-    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot_obesity_combined.png"),
+svglite(
+    filename = file.path(base_dir, "results", "figures", "severe_infection_cox_forest_plot_obesity_combined.svg"),
     width = 10,      # inches
-    height = 15,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
-
+    height = 15)
+    
 cox_plot_df %>%
     forestplot(labeltext = c("covariate", "hr_ci", "n_n_cases"),
              mean = HR, 
@@ -342,3 +337,112 @@ cox_plot_df %>%
 #   fp_set_zebra_style(zebra_colors)  
 
 dev.off()
+
+
+#############################################################################################
+################ Test age and sex as effect modifier for 3 obesity clases ###################
+#############################################################################################
+
+surv_data_local <- surv_data_local %>%
+                        mutate(age_group_at_index = case_when(
+                            age_at_index < 6 ~ "2-5",
+                            age_at_index < 12 ~ "6-11",
+                            age_at_index <= 18 ~ "12-18"))
+
+#############################################################################################
+# Test for age and BMI interaction
+
+# perform model fitting explicitly
+message("Reset ref levels")                       
+cox_fit_data <- surv_data_local %>% 
+    set_ref_levels(., 
+                by_infection = FALSE,
+                index_ref = "Q1-2016") %>%
+    mutate(age_group_at_index = relevel(as.factor(age_group_at_index), ref = "2-5"))
+         
+outcome_var = "sev_infection_censored_flag", 
+time_var = "sev_infection_days_censored"
+covariates = c("age_group_at_index*bmi_category", "gender_concept_name")
+cox_formula <- as.formula(paste("Surv(", time_var, "/365.25, ", outcome_var, ") ~" , 
+                                paste(covariates, collapse = "+")))
+
+message("Perform cox proportional model fit")                    
+cox_models <- coxph(cox_formula, 
+                    data = cox_fit_data)
+
+# Extract data 
+cox_sum <- summary(cox_models)
+
+#############################################################################################
+# Test for gender and BMI interaction
+
+# perform model fitting explicitly
+message("Reset ref levels")                       
+cox_fit_data <- surv_data_local %>% 
+    set_ref_levels(., 
+                by_infection = FALSE,
+                index_ref = "Q1-2016") %>%
+    mutate(age_group_at_index = relevel(as.factor(age_group_at_index), ref = "2-5"))
+         
+outcome_var = "sev_infection_censored_flag", 
+time_var = "sev_infection_days_censored"
+covariates = c("age_group_at_index", "bmi_category*gender_concept_name")
+cox_formula <- as.formula(paste("Surv(", time_var, "/365.25, ", outcome_var, ") ~" , 
+                                paste(covariates, collapse = "+")))
+
+message("Perform cox proportional model fit")                    
+cox_models <- coxph(cox_formula, 
+                    data = cox_fit_data)
+
+# Extract data 
+cox_sum <- summary(cox_models)
+
+#############################################################################################
+# Subgroup analysis for asthma patients
+all_covars <- c("age_at_index", "gender_concept_name", "race_eth", 
+                    "insurance_type", "adi_quintiles", "index_period", "site", 
+                    "asthma_flag", "diabetes_flag", "eczema_flag", "acg_quantile", 
+                    "bmi_category")
+
+all_outcomes <- c("incident_infection_days_censored", "incident_infection_censored_flag",
+                "sev_infection_censored_flag", "sev_infection_days_censored")
+
+# perform model fitting explicitly
+message("Reset ref levels")                       
+cox_fit_data <- surv_data_local %>% 
+    set_ref_levels(., 
+                by_infection = FALSE,
+                index_ref = "Q1-2016") %>%
+    filter(asthma_flag == "No")
+    # mutate(age_group_at_index = relevel(as.factor(age_group_at_index), ref = "2-5"))
+
+outcome_var = "sev_infection_censored_flag"
+time_var = "sev_infection_days_censored"
+# full model
+covariates = c("age_at_index", "gender_concept_name", "race_eth", 
+                    "insurance_type", "adi_quintiles", "index_period", "site", 
+                    "diabetes_flag", "acg_quantile", "eczema_flag",
+                    "bmi_category")
+
+# base model
+covariates = c("age_at_index", "gender_concept_name", 
+                    "bmi_category")
+
+cox_formula <- as.formula(paste("Surv(", time_var, "/365.25, ", outcome_var, ") ~" , 
+                                paste(covariates, collapse = "+")))
+
+message("Perform cox proportional model fit")                    
+cox_models <- coxph(cox_formula, 
+                    data = cox_fit_data)
+
+# Extract data 
+cox_sum <- summary(cox_models)
+
+surv_data_local %>%
+    # filter(eczema_flag == "Yes") %>%
+    mutate(incident_infection_censored_flag = if_else(incident_infection_censored_flag == 0, "No", "Yes")) %>%
+    group_by(asthma_flag, bmi_category, incident_infection_censored_flag) %>%
+    summarise(n = n()) %>% ungroup() %>%
+    pivot_wider(names_from = incident_infection_censored_flag, values_from = n) %>%
+    mutate(total = Yes + No) %>%
+    mutate(pct = round(Yes/total*100, 1)) 

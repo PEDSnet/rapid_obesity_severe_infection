@@ -126,7 +126,12 @@ insurance_type_2 <- results_tbl("bmi_outpatient_cat") %>%
 insurance_type_1 %>%
     union(insurance_type_2) %>%
     # filter(is.na(insurance_type)) # everybody should have a valid insurance type since this is a required field 
-    distinct(person_id, visit_occurrence_id, .keep_all = TRUE) %>% # need to keep the bmi_z_measurement_id to link to bmi cat, select an arbitrary bmi for dates with more than 1 BMI
+    mutate(insurance_rank = case_when(visit_payer_type_concept_id == 31968 ~ 2, # primary insurance
+                                    visit_payer_type_concept_id == 31969 ~ 1, # secondary insurance
+                                    TRUE ~ 0)) %>%
+    group_by(person_id, visit_occurrence_id) %>%
+    slice_max(insurance_rank, n = 1, with_ties = FALSE) %>%
+    ungroup() %>%
     output_tbl("bmi_outpatient_with_insurance")
 
 # exclude invalid bmi records

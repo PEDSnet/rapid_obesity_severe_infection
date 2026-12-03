@@ -310,9 +310,9 @@ results_tbl("survival_dataset") %>%
     collect() %>%
     prettify_kable()
 
-results_tbl("survival_dataset") %>% count()
-    # filter(sev_infection_censored_event_type == "severe infection") %>%
-    summarise(n = sum(sev_infection_days_censored)/365.25)
+# surv_data_local %>% 
+#     # filter(sev_infection_censored_event_type == "severe infection") %>%
+#     summarise(quantile(sev_infection_days_censored/365.25, c(.25, .5, .75)))
 ```
 
 # Aim 3
@@ -376,6 +376,33 @@ all_covars <- c("age_at_index", "gender_concept_name", "race_eth",
                     "insurance_type", "adi_quintiles", "acg_quantile", 
                     "site", 
                     "asthma_flag", "diabetes_flag", "eczema_flag", 
+                    "bmi_category")
+
+source(file.path(base_dir, "code", "driver_Aim3.R"))
+
+paf_by_period %>%
+    select(period, hr_obesity, hr_overweight, p_overweight, p_obesity_combined) %>%
+    prettify_kable()
+
+sim_sum <- sim_results %>%
+    group_by(period) %>%
+    summarise(
+        PAF_mean    = round(mean(PAF)*100, 3),
+        PAF_lower95 = round(quantile(PAF, 0.025)*100, 3),
+        PAF_upper95 = round(quantile(PAF, 0.975)*100, 3)
+    ) %>% ungroup()
+
+sim_sum %>% prettify_kable()
+
+paf_2017_2018 <- sim_sum %>% filter(period == "2017-2018") %>% select(PAF_mean) %>% pull()
+paf_2021_2023 <- sim_sum %>% filter(period == "2021-2023") %>% select(PAF_mean) %>% pull()
+```
+
+- Based on the point estimates alone, the attributable burden declined from `r paf_2017_2018`% pre-pandemic to `r paf_2021_2023`% post-pandemic period. <!-- However, given how wide each confident intervals are and how much they overlap this difference is not clearly distinguishable from random variation.--> The mean and 95% confidence interval for the paired-difference of PAF estimates between pre-pandemic and post-pandemic periods is `r round(mean(paf_diff$diff*100), 2)` 95%CI (`r round(quantile(paf_diff$diff, c(0.025, 0.975))*100, 2)`). 
+
+## Base model (sex- & age- adjusted)
+```{r paf_base_model}
+all_covars <- c("age_at_index", "gender_concept_name", 
                     "bmi_category")
 
 source(file.path(base_dir, "code", "driver_Aim3.R"))

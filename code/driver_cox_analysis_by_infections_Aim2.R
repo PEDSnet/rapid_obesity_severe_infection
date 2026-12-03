@@ -134,6 +134,7 @@ bmi_colors <- c("black", "#1B7837",  # green
                 "#A6D96A",  # orange
                 "#F46D43",  
                 "red")  
+cox_results_by_infections_base <- read.csv(file.path(base_dir, "results", "cox_results_by_infections_base_model.csv"))
 
 cox_plot_df <- cox_results_by_infections_base %>%
                     rename_covariates() %>%
@@ -234,13 +235,11 @@ cox_plot_df <- cox_results_by_infections_base %>%
                     #                       extra_var == "sev_hiv" ~ "HIV"))
                     arrange(covar_levels) 
 
-png(
-    filename = file.path(base_dir, "results", "figures", "sev_by_infections_base_model_cox_forest_plot_only_obesity.png"),
+svglite(
+    filename = file.path(base_dir, "results", "figures", "sev_by_infections_base_model_cox_forest_plot_only_obesity.svg"),
     width = 10,      # inches
-    height = 15,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
+    height = 15)   # 300 dpi = publication quality
+
 
 # Add 2 placeholder colors at the top for the header rows
 plot_colors_padded <- c(rep(NA, 2), cox_plot_df$plot_color)
@@ -318,6 +317,8 @@ cox_results_by_infections_full %>%
     arrange(covar_levels) %>%
     write.csv(file.path(base_dir, "results", "cox_results_by_infections_full_model.csv"), row.names = FALSE)
 
+cox_results_by_infections_full <- read.csv(file.path(base_dir, "results", "cox_results_by_infections_full_model.csv"))
+
 cox_plot_df <- cox_results_by_infections_full %>%
                     rename_covariates() %>%
                     filter(type == "header" | covariate %in% c("Obesity", "Obesity class 1", "Obesity class 2", "Obesity class 3",
@@ -392,17 +393,13 @@ cox_plot_df <- cox_results_by_infections_full %>%
                                                 covariate == "Obesity class 3"              ~ bmi_colors[5], 
                                                 TRUE ~ "darkblue"))
                     
-
-png(
-    filename = file.path(base_dir, "results", "figures", "sev_by_infections_full_model_cox_forest_plot_only_obesity.png"),
+library(svglite)
+svglite(
+    filename = file.path(base_dir, "results", "figures", "sev_by_infections_full_model_cox_forest_plot_only_obesity.svg"),
     width = 10,      # inches
-    height = 15,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
+    height = 15)       # inches
 
 plot_colors_padded <- c(rep(NA, 2), cox_plot_df$plot_color)
-
 obesity_1_rows    <- which(cox_plot_df$covariate == "Obesity class 1")
 obesity_2_rows    <- which(cox_plot_df$covariate == "Obesity class 2")
 obesity_3_rows    <- which(cox_plot_df$covariate == "Obesity class 3")
@@ -479,6 +476,8 @@ cox_results_by_infections_base %>%
     filter(!covariate %in% c("age_at_index", "MALE")) %>%
     arrange(covar_levels) %>%
     write.csv(file.path(base_dir, "results", "cox_results_by_infections_base_model_obesity_combined.csv"), row.names = FALSE)
+
+cox_results_by_infections_base <- read.csv(file.path(base_dir, "results", "cox_results_by_infections_base_model_obesity_combined.csv"))
 
 bmi_colors <- c("black", "#1B7837",  # green
                 # "#A6D96A",  # orange
@@ -559,13 +558,10 @@ cox_plot_df <- cox_results_by_infections_base %>%
                                           extra_var == "sev_hiv" ~ "HIV"))
                     arrange(covar_levels)
 
-png(
-    filename = file.path(base_dir, "results", "figures", "sev_by_infections_base_model_cox_forest_plot_only_obesity_combined.png"),
+svglite(
+    filename = file.path(base_dir, "results", "figures", "sev_by_infections_base_model_cox_forest_plot_only_obesity_combined.svg"),
     width = 10,      # inches
-    height = 8,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
+    height = 8)       # inches
 
 # Add 2 placeholder colors at the top for the header rows
 plot_colors_padded <- c(rep(NA, 2), cox_plot_df$plot_color)
@@ -642,6 +638,8 @@ cox_results_by_infections_full %>%
     arrange(covar_levels) %>%
     write.csv(file.path(base_dir, "results", "cox_results_by_infections_full_model_obesity_combined.csv"), row.names = FALSE)
 
+cox_results_by_infections_full <- read.csv(file.path(base_dir, "results", "cox_results_by_infections_full_model_obesity_combined.csv"))
+
 cox_plot_df <- cox_results_by_infections_full %>%
                     rename_covariates() %>%
                     filter(type == "header" | covariate %in% c("Obesity", "Overweight", "Healthy weight (ref)")) %>%
@@ -696,6 +694,8 @@ dev.off()
 
 
 # if only plot the obesity HRs
+# cox_results_by_infections_full <- read.csv(file.path(base_dir, "results", "cox_results_by_infections_full_model_obesity_combined.csv"), row.names = FALSE)
+
 cox_plot_df <- cox_results_by_infections_full %>%
                     rename_covariates() %>%
                     filter(type == "header" | covariate %in% c("Obesity")) %>%
@@ -706,13 +706,10 @@ cox_plot_df <- cox_results_by_infections_full %>%
                                                 TRUE ~ "darkblue"))
                     
 
-png(
-    filename = file.path(base_dir, "results", "figures", "sev_by_infections_full_model_cox_forest_plot_only_obesity_combined.png"),
+svglite(
+    filename = file.path(base_dir, "results", "figures", "sev_by_infections_full_model_cox_forest_plot_only_obesity_combined.svg"),
     width = 10,      # inches
-    height = 8,       # inches
-    units = "in",
-    res = 300         # 300 dpi = publication quality
-)
+    height = 8)
 
 plot_colors_padded <- c(rep(NA, 2), cox_plot_df$plot_color)
 

@@ -97,7 +97,8 @@ set_ref_levels <- function(tbl,
         mutate(adi_quintiles = relevel(as.factor(adi_quintiles), ref = "ADI Q1")) %>%
         mutate(acg_quantile = relevel(as.factor(acg_quantile), ref = "ACG DxPM Q1")) %>%
         mutate(insurance_type = relevel(as.factor(insurance_type), ref = "Medicaid/sCHIP")) %>%
-        mutate(index_period = relevel(as.factor(index_period), ref = index_ref)) 
+        mutate(index_period = relevel(as.factor(index_period), ref = index_ref))
+        
 
     if(by_infection){
         tbl <- tbl %>%

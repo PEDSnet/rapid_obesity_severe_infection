@@ -13,8 +13,6 @@ The codes were run against the PEDSnet database version 6.2 using R version 4.5.
 
 **Clinicians/Scientific Lead:** Amanda Nickle, Kenneth Walter McKinley
 
-**Project Manager:** Elana Dicocco
-
 ## Code Organization
 
 - [setup_argos.R](https://github.com/PEDSnet/rapid_obesity_severe_infection/blob/main/site/setup_argos.R) manages the database connection and loading the necessary files. Source this first. 
